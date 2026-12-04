@@ -1,0 +1,122 @@
+{
+  "A": {
+    "correct": 286,
+    "total": 2600,
+    "tied_top": 2,
+    "output_one_or_two": 19,
+    "by_length": {
+      "4": {
+        "correct": 21,
+        "total": 200
+      },
+      "5": {
+        "correct": 21,
+        "total": 200
+      },
+      "6": {
+        "correct": 24,
+        "total": 200
+      },
+      "7": {
+        "correct": 22,
+        "total": 200
+      },
+      "8": {
+        "correct": 13,
+        "total": 200
+      },
+      "9": {
+        "correct": 21,
+        "total": 200
+      },
+      "10": {
+        "correct": 14,
+        "total": 200
+      },
+      "11": {
+        "correct": 20,
+        "total": 200
+      },
+      "12": {
+        "correct": 28,
+        "total": 200
+      },
+      "13": {
+        "correct": 32,
+        "total": 200
+      },
+      "14": {
+        "correct": 20,
+        "total": 200
+      },
+      "15": {
+        "correct": 23,
+        "total": 200
+      },
+      "16": {
+        "correct": 27,
+        "total": 200
+      }
+    }
+  },
+  "B": {
+    "correct": 407,
+    "total": 2600,
+    "tied_top": 0,
+    "output_one_or_two": 400,
+    "by_length": {
+      "4": {
+        "correct": 32,
+        "total": 200
+      },
+      "5": {
+        "correct": 39,
+        "total": 200
+      },
+      "6": {
+        "correct": 35,
+        "total": 200
+      },
+      "7": {
+        "correct": 46,
+        "total": 200
+      },
+      "8": {
+        "correct": 41,
+        "total": 200
+      },
+      "9": {
+        "correct": 32,
+        "total": 200
+      },
+      "10": {
+        "correct": 38,
+        "total": 200
+      },
+      "11": {
+        "correct": 32,
+        "total": 200
+      },
+      "12": {
+        "correct": 26,
+        "total": 200
+      },
+      "13": {
+        "correct": 22,
+        "total": 200
+      },
+      "14": {
+        "correct": 23,
+        "total": 200
+      },
+      "15": {
+        "correct": 19,
+        "total": 200
+      },
+      "16": {
+        "correct": 22,
+        "total": 200
+      }
+    }
+  }
+}

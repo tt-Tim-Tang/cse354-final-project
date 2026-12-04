@@ -1,0 +1,113 @@
+{
+  "groups": {
+    "neg": {
+      "total": 156,
+      "correct": 156,
+      "same_parity": 156
+    },
+    "sub": {
+      "total": 170,
+      "correct": 88,
+      "same_parity": 170
+    },
+    "add": {
+      "total": 174,
+      "correct": 108,
+      "same_parity": 174
+    }
+  },
+  "prefixes": {
+    "1": {
+      "total": 500,
+      "correct": 352,
+      "same_parity": 500,
+      "exact_prefix_seen": 500
+    },
+    "2": {
+      "total": 500,
+      "correct": 180,
+      "same_parity": 406,
+      "exact_prefix_seen": 352
+    },
+    "3": {
+      "total": 500,
+      "correct": 100,
+      "same_parity": 321,
+      "exact_prefix_seen": 98
+    },
+    "4": {
+      "total": 400,
+      "correct": 62,
+      "same_parity": 231,
+      "exact_prefix_seen": 6
+    },
+    "5": {
+      "total": 300,
+      "correct": 49,
+      "same_parity": 166,
+      "exact_prefix_seen": 0
+    },
+    "6": {
+      "total": 200,
+      "correct": 35,
+      "same_parity": 105,
+      "exact_prefix_seen": 0
+    },
+    "7": {
+      "total": 100,
+      "correct": 10,
+      "same_parity": 45,
+      "exact_prefix_seen": 0
+    }
+  },
+  "examples": [
+    {
+      "id": "valid-6",
+      "op": "sub",
+      "start": 9,
+      "text": "decrease the value by 6",
+      "expected": 3,
+      "readout": 5
+    },
+    {
+      "id": "valid-8",
+      "op": "add",
+      "start": 7,
+      "text": "add 7",
+      "expected": 4,
+      "readout": 6
+    },
+    {
+      "id": "valid-9",
+      "op": "sub",
+      "start": 1,
+      "text": "subtract 7",
+      "expected": 4,
+      "readout": 8
+    },
+    {
+      "id": "valid-14",
+      "op": "sub",
+      "start": 6,
+      "text": "decrease the value by 7",
+      "expected": 9,
+      "readout": 3
+    },
+    {
+      "id": "valid-21",
+      "op": "add",
+      "start": 6,
+      "text": "increase the value by 2",
+      "expected": 8,
+      "readout": 2
+    },
+    {
+      "id": "valid-25",
+      "op": "add",
+      "start": 9,
+      "text": "increase the value by 1",
+      "expected": 0,
+      "readout": 8
+    }
+  ]
+}

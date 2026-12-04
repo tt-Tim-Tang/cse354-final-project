@@ -1,0 +1,22 @@
+{
+  "train": {
+    "1": {
+      "correct": 161,
+      "total": 1000
+    },
+    "2": {
+      "correct": 164,
+      "total": 1000
+    }
+  },
+  "test": {
+    "1": {
+      "correct": 1,
+      "total": 20
+    },
+    "2": {
+      "correct": 13,
+      "total": 120
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "fp16": [
+    {
+      "epoch": 3,
+      "skipped_updates": 0,
+      "train_native": 430,
+      "train_fp32": 442,
+      "test_native": 1,
+      "test_fp32": 1
+    },
+    {
+      "epoch": 6,
+      "skipped_updates": 0,
+      "train_native": 787,
+      "train_fp32": 774,
+      "test_native": 2,
+      "test_fp32": 2
+    },
+    {
+      "epoch": 9,
+      "skipped_updates": 0,
+      "train_native": 953,
+      "train_fp32": 961,
+      "test_native": 3,
+      "test_fp32": 3
+    }
+  ],
+  "bf16": [
+    {
+      "epoch": 3,
+      "skipped_updates": 0,
+      "train_native": 120,
+      "train_fp32": 139,
+      "test_native": 1,
+      "test_fp32": 1
+    },
+    {
+      "epoch": 6,
+      "skipped_updates": 0,
+      "train_native": 205,
+      "train_fp32": 260,
+      "test_native": 1,
+      "test_fp32": 1
+    },
+    {
+      "epoch": 9,
+      "skipped_updates": 0,
+      "train_native": 301,
+      "train_fp32": 321,
+      "test_native": 1,
+      "test_fp32": 0
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "groups": {
+    "neg": {
+      "total": 156,
+      "correct": 156,
+      "same_parity": 156
+    },
+    "sub": {
+      "total": 170,
+      "correct": 136,
+      "same_parity": 170
+    },
+    "add": {
+      "total": 174,
+      "correct": 98,
+      "same_parity": 174
+    }
+  },
+  "prefixes": {
+    "1": {
+      "total": 500,
+      "correct": 390,
+      "same_parity": 500,
+      "exact_prefix_seen": 500
+    },
+    "2": {
+      "total": 500,
+      "correct": 196,
+      "same_parity": 500,
+      "exact_prefix_seen": 352
+    },
+    "3": {
+      "total": 500,
+      "correct": 141,
+      "same_parity": 500,
+      "exact_prefix_seen": 98
+    },
+    "4": {
+      "total": 400,
+      "correct": 96,
+      "same_parity": 400,
+      "exact_prefix_seen": 6
+    },
+    "5": {
+      "total": 300,
+      "correct": 71,
+      "same_parity": 299,
+      "exact_prefix_seen": 0
+    },
+    "6": {
+      "total": 200,
+      "correct": 33,
+      "same_parity": 196,
+      "exact_prefix_seen": 0
+    },
+    "7": {
+      "total": 100,
+      "correct": 27,
+      "same_parity": 95,
+      "exact_prefix_seen": 0
+    }
+  },
+  "examples": [
+    {
+      "id": "valid-14",
+      "op": "sub",
+      "start": 6,
+      "text": "decrease the value by 7",
+      "expected": 9,
+      "readout": 1
+    },
+    {
+      "id": "valid-21",
+      "op": "add",
+      "start": 6,
+      "text": "increase the value by 2",
+      "expected": 8,
+      "readout": 4
+    },
+    {
+      "id": "valid-25",
+      "op": "add",
+      "start": 9,
+      "text": "increase the value by 1",
+      "expected": 0,
+      "readout": 8
+    },
+    {
+      "id": "valid-26",
+      "op": "sub",
+      "start": 3,
+      "text": "subtract 1",
+      "expected": 2,
+      "readout": 4
+    },
+    {
+      "id": "valid-32",
+      "op": "add",
+      "start": 4,
+      "text": "increase the value by 4",
+      "expected": 8,
+      "readout": 0
+    },
+    {
+      "id": "valid-57",
+      "op": "sub",
+      "start": 6,
+      "text": "decrease the value by 7",
+      "expected": 9,
+      "readout": 1
+    }
+  ]
+}

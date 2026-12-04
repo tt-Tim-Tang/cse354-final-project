@@ -1,0 +1,87 @@
+[
+  {
+    "epoch": 1,
+    "final_correct": 0,
+    "final_total": 32
+  },
+  {
+    "epoch": 5,
+    "final_correct": 5,
+    "final_total": 32
+  },
+  {
+    "epoch": 10,
+    "final_correct": 4,
+    "final_total": 32
+  },
+  {
+    "epoch": 15,
+    "final_correct": 5,
+    "final_total": 32
+  },
+  {
+    "epoch": 20,
+    "final_correct": 4,
+    "final_total": 32
+  },
+  {
+    "epoch": 25,
+    "final_correct": 12,
+    "final_total": 32
+  },
+  {
+    "epoch": 30,
+    "final_correct": 20,
+    "final_total": 32
+  },
+  {
+    "epoch": 35,
+    "final_correct": 28,
+    "final_total": 32
+  },
+  {
+    "epoch": 40,
+    "final_correct": 25,
+    "final_total": 32
+  },
+  {
+    "epoch": 45,
+    "final_correct": 32,
+    "final_total": 32
+  },
+  {
+    "epoch": 50,
+    "final_correct": 32,
+    "final_total": 32
+  },
+  {
+    "epoch": 55,
+    "final_correct": 26,
+    "final_total": 32
+  },
+  {
+    "epoch": 60,
+    "final_correct": 32,
+    "final_total": 32
+  },
+  {
+    "epoch": 65,
+    "final_correct": 32,
+    "final_total": 32
+  },
+  {
+    "epoch": 70,
+    "final_correct": 32,
+    "final_total": 32
+  },
+  {
+    "epoch": 75,
+    "final_correct": 32,
+    "final_total": 32
+  },
+  {
+    "epoch": 80,
+    "final_correct": 32,
+    "final_total": 32
+  }
+]

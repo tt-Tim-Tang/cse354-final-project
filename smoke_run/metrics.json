@@ -1,0 +1,170 @@
+{
+  "A": {
+    "by_length": {
+      "4": {
+        "correct": 1,
+        "total": 1
+      },
+      "5": {
+        "correct": 1,
+        "total": 1
+      },
+      "6": {
+        "correct": 0,
+        "total": 1
+      },
+      "7": {
+        "correct": 0,
+        "total": 1
+      },
+      "8": {
+        "correct": 0,
+        "total": 1
+      },
+      "9": {
+        "correct": 0,
+        "total": 1
+      },
+      "10": {
+        "correct": 0,
+        "total": 1
+      },
+      "11": {
+        "correct": 0,
+        "total": 1
+      },
+      "12": {
+        "correct": 1,
+        "total": 1
+      },
+      "13": {
+        "correct": 0,
+        "total": 1
+      },
+      "14": {
+        "correct": 0,
+        "total": 1
+      },
+      "15": {
+        "correct": 0,
+        "total": 1
+      },
+      "16": {
+        "correct": 0,
+        "total": 1
+      }
+    },
+    "short": {
+      "correct": 2,
+      "total": 5
+    },
+    "long": {
+      "correct": 1,
+      "total": 8
+    },
+    "swap_both": {
+      "correct": 0,
+      "total": 4
+    },
+    "unseen": {
+      "correct": 2,
+      "total": 5
+    },
+    "unseen_original": {
+      "correct": 2,
+      "total": 5
+    },
+    "story": {
+      "correct": 2,
+      "total": 5
+    },
+    "story_original": {
+      "correct": 2,
+      "total": 5
+    }
+  },
+  "B": {
+    "by_length": {
+      "4": {
+        "correct": 1,
+        "total": 1
+      },
+      "5": {
+        "correct": 1,
+        "total": 1
+      },
+      "6": {
+        "correct": 0,
+        "total": 1
+      },
+      "7": {
+        "correct": 0,
+        "total": 1
+      },
+      "8": {
+        "correct": 0,
+        "total": 1
+      },
+      "9": {
+        "correct": 0,
+        "total": 1
+      },
+      "10": {
+        "correct": 0,
+        "total": 1
+      },
+      "11": {
+        "correct": 0,
+        "total": 1
+      },
+      "12": {
+        "correct": 1,
+        "total": 1
+      },
+      "13": {
+        "correct": 0,
+        "total": 1
+      },
+      "14": {
+        "correct": 0,
+        "total": 1
+      },
+      "15": {
+        "correct": 0,
+        "total": 1
+      },
+      "16": {
+        "correct": 0,
+        "total": 1
+      }
+    },
+    "short": {
+      "correct": 2,
+      "total": 5
+    },
+    "long": {
+      "correct": 1,
+      "total": 8
+    },
+    "swap_both": {
+      "correct": 0,
+      "total": 4
+    },
+    "unseen": {
+      "correct": 2,
+      "total": 5
+    },
+    "unseen_original": {
+      "correct": 2,
+      "total": 5
+    },
+    "story": {
+      "correct": 2,
+      "total": 5
+    },
+    "story_original": {
+      "correct": 2,
+      "total": 5
+    }
+  }
+}

@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "test-0",
+    "answer": 6,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-1",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-2",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-3",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-4",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-5",
+    "answer": 0,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-6",
+    "answer": 6,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-7",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-8",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-9",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-10",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-11",
+    "answer": 2,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-12",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-13",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-14",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-15",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-16",
+    "answer": 6,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-17",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-18",
+    "answer": 0,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-19",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-20",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-21",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-22",
+    "answer": 0,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-23",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-24",
+    "answer": 2,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-25",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-26",
+    "answer": 6,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-27",
+    "answer": 4,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-28",
+    "answer": 6,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-29",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-30",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-31",
+    "answer": 9,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-32",
+    "answer": 0,
+    "emitted": " 0",
+    "correct": true,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-33",
+    "answer": 2,
+    "emitted": " 2",
+    "correct": true,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-34",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-35",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-36",
+    "answer": 6,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-37",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-38",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-39",
+    "answer": 0,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-40",
+    "answer": 2,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-41",
+    "answer": 2,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-42",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-43",
+    "answer": 2,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-44",
+    "answer": 2,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-45",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-46",
+    "answer": 0,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-47",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-48",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-49",
+    "answer": 0,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-50",
+    "answer": 9,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-51",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-52",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-53",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-54",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-55",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-56",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-57",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-58",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-59",
+    "answer": 0,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-60",
+    "answer": 6,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-61",
+    "answer": 3,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-62",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-63",
+    "answer": 6,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-64",
+    "answer": 0,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-65",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-66",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-67",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-68",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-69",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-70",
+    "answer": 9,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-71",
+    "answer": 2,
+    "emitted": " 3",
+    "correct": false,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-72",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-73",
+    "answer": 9,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-74",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-75",
+    "answer": 9,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-76",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-77",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-78",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-79",
+    "answer": 9,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-80",
+    "answer": 2,
+    "emitted": " 2",
+    "correct": true,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-81",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-82",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-83",
+    "answer": 9,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-84",
+    "answer": 0,
+    "emitted": " 3",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-85",
+    "answer": 6,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-86",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-87",
+    "answer": 0,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-88",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-89",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-90",
+    "answer": 2,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-91",
+    "answer": 9,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-92",
+    "answer": 9,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-93",
+    "answer": 6,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-94",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-95",
+    "answer": 0,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-96",
+    "answer": 6,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-97",
+    "answer": 9,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-98",
+    "answer": 6,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-99",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-100",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-101",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-102",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-103",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-104",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-105",
+    "answer": 9,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-106",
+    "answer": 0,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-107",
+    "answer": 6,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      3
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-108",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-109",
+    "answer": 1,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-110",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-111",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-112",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-113",
+    "answer": 2,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-114",
+    "answer": 2,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-115",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-116",
+    "answer": 0,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-117",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-118",
+    "answer": 7,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-119",
+    "answer": 6,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-120",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-121",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-122",
+    "answer": 9,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-123",
+    "answer": 9,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-124",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-125",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-126",
+    "answer": 9,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-127",
+    "answer": 8,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-128",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-129",
+    "answer": 5,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-130",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-131",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-132",
+    "answer": 3,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-133",
+    "answer": 5,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [],
+    "step_predictions": null
+  },
+  {
+    "id": "test-134",
+    "answer": 2,
+    "emitted": " 2",
+    "correct": true,
+    "step_targets": [
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-135",
+    "answer": 4,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-136",
+    "answer": 8,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-137",
+    "answer": 3,
+    "emitted": " 2",
+    "correct": false,
+    "step_targets": [
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-138",
+    "answer": 2,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "test-139",
+    "answer": 7,
+    "emitted": " 1",
+    "correct": false,
+    "step_targets": [
+      2
+    ],
+    "step_predictions": null
+  }
+]

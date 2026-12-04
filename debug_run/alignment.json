@@ -1,0 +1,974 @@
+[
+  {
+    "id": "debug-01",
+    "prompt": "Start at 1. Work modulo 10. add 3; negate the value; add 2; subtract 1; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 1. Work modulo 10. add 3;",
+        "token_index": 10,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. add 3; negate the value;",
+        "token_index": 15,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. add 3; negate the value; add 2;",
+        "token_index": 18,
+        "target": 8
+      }
+    ]
+  },
+  {
+    "id": "debug-02",
+    "prompt": "Start at 1. Work modulo 10. negate the value; add 3; add 2; subtract 1; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 1. Work modulo 10. negate the value;",
+        "token_index": 12,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. negate the value; add 3;",
+        "token_index": 15,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. negate the value; add 3; add 2;",
+        "token_index": 18,
+        "target": 4
+      }
+    ]
+  },
+  {
+    "id": "debug-03",
+    "prompt": "Start at 7. Work modulo 10. add 7; flip the sign; add 5; decrease the value by 7; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 7. Work modulo 10. add 7;",
+        "token_index": 10,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 7. Work modulo 10. add 7; flip the sign;",
+        "token_index": 14,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 7. Work modulo 10. add 7; flip the sign; add 5;",
+        "token_index": 17,
+        "target": 1
+      }
+    ]
+  },
+  {
+    "id": "debug-04",
+    "prompt": "Start at 2. Work modulo 10. negate the value; subtract 7; add 8; subtract 9; flip the sign; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 2. Work modulo 10. negate the value;",
+        "token_index": 12,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 2. Work modulo 10. negate the value; subtract 7;",
+        "token_index": 15,
+        "target": 1
+      },
+      {
+        "prefix": "Start at 2. Work modulo 10. negate the value; subtract 7; add 8;",
+        "token_index": 18,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 2. Work modulo 10. negate the value; subtract 7; add 8; subtract 9;",
+        "token_index": 21,
+        "target": 0
+      }
+    ]
+  },
+  {
+    "id": "debug-05",
+    "prompt": "Start at 5. Work modulo 10. subtract 9; flip the sign; subtract 6; subtract 3; negate the value; increase the value by 2; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 5. Work modulo 10. subtract 9;",
+        "token_index": 10,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. subtract 9; flip the sign;",
+        "token_index": 14,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. subtract 9; flip the sign; subtract 6;",
+        "token_index": 17,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. subtract 9; flip the sign; subtract 6; subtract 3;",
+        "token_index": 20,
+        "target": 5
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. subtract 9; flip the sign; subtract 6; subtract 3; negate the value;",
+        "token_index": 25,
+        "target": 5
+      }
+    ]
+  },
+  {
+    "id": "debug-06",
+    "prompt": "Start at 6. Work modulo 10. add 1; subtract 8; add 2; subtract 6; decrease the value by 5; negate the value; flip the sign; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 6. Work modulo 10. add 1;",
+        "token_index": 10,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. add 1; subtract 8;",
+        "token_index": 13,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. add 1; subtract 8; add 2;",
+        "token_index": 16,
+        "target": 1
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. add 1; subtract 8; add 2; subtract 6;",
+        "token_index": 19,
+        "target": 5
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. add 1; subtract 8; add 2; subtract 6; decrease the value by 5;",
+        "token_index": 25,
+        "target": 0
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. add 1; subtract 8; add 2; subtract 6; decrease the value by 5; negate the value;",
+        "token_index": 30,
+        "target": 0
+      }
+    ]
+  },
+  {
+    "id": "debug-07",
+    "prompt": "Start at 4. Work modulo 10. decrease the value by 8; add 1; add 7; flip the sign; add 8; increase the value by 8; increase the value by 3; negate the value; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 4. Work modulo 10. decrease the value by 8;",
+        "token_index": 13,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. decrease the value by 8; add 1;",
+        "token_index": 16,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. decrease the value by 8; add 1; add 7;",
+        "token_index": 19,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. decrease the value by 8; add 1; add 7; flip the sign;",
+        "token_index": 23,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. decrease the value by 8; add 1; add 7; flip the sign; add 8;",
+        "token_index": 26,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. decrease the value by 8; add 1; add 7; flip the sign; add 8; increase the value by 8;",
+        "token_index": 32,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. decrease the value by 8; add 1; add 7; flip the sign; add 8; increase the value by 8; increase the value by 3;",
+        "token_index": 38,
+        "target": 5
+      }
+    ]
+  },
+  {
+    "id": "debug-08",
+    "prompt": "Start at 9. Work modulo 10. subtract 1; negate the value; add 9; subtract 5; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 9. Work modulo 10. subtract 1;",
+        "token_index": 10,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. subtract 1; negate the value;",
+        "token_index": 15,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. subtract 1; negate the value; add 9;",
+        "token_index": 18,
+        "target": 1
+      }
+    ]
+  },
+  {
+    "id": "debug-09",
+    "prompt": "Start at 4. Work modulo 10. negate the value; increase the value by 4; negate the value; add 7; flip the sign; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 4. Work modulo 10. negate the value;",
+        "token_index": 12,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. negate the value; increase the value by 4;",
+        "token_index": 18,
+        "target": 0
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. negate the value; increase the value by 4; negate the value;",
+        "token_index": 23,
+        "target": 0
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. negate the value; increase the value by 4; negate the value; add 7;",
+        "token_index": 26,
+        "target": 7
+      }
+    ]
+  },
+  {
+    "id": "debug-10",
+    "prompt": "Start at 5. Work modulo 10. subtract 1; flip the sign; flip the sign; subtract 7; add 1; flip the sign; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 5. Work modulo 10. subtract 1;",
+        "token_index": 10,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. subtract 1; flip the sign;",
+        "token_index": 14,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. subtract 1; flip the sign; flip the sign;",
+        "token_index": 18,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. subtract 1; flip the sign; flip the sign; subtract 7;",
+        "token_index": 21,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. subtract 1; flip the sign; flip the sign; subtract 7; add 1;",
+        "token_index": 24,
+        "target": 8
+      }
+    ]
+  },
+  {
+    "id": "debug-11",
+    "prompt": "Start at 9. Work modulo 10. increase the value by 7; flip the sign; flip the sign; flip the sign; subtract 6; flip the sign; negate the value; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 7;",
+        "token_index": 13,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 7; flip the sign;",
+        "token_index": 17,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 7; flip the sign; flip the sign;",
+        "token_index": 21,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 7; flip the sign; flip the sign; flip the sign;",
+        "token_index": 25,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 7; flip the sign; flip the sign; flip the sign; subtract 6;",
+        "token_index": 28,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 7; flip the sign; flip the sign; flip the sign; subtract 6; flip the sign;",
+        "token_index": 32,
+        "target": 2
+      }
+    ]
+  },
+  {
+    "id": "debug-12",
+    "prompt": "Start at 3. Work modulo 10. increase the value by 5; subtract 2; flip the sign; subtract 8; flip the sign; flip the sign; negate the value; add 3; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 3. Work modulo 10. increase the value by 5;",
+        "token_index": 13,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 3. Work modulo 10. increase the value by 5; subtract 2;",
+        "token_index": 16,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 3. Work modulo 10. increase the value by 5; subtract 2; flip the sign;",
+        "token_index": 20,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 3. Work modulo 10. increase the value by 5; subtract 2; flip the sign; subtract 8;",
+        "token_index": 23,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 3. Work modulo 10. increase the value by 5; subtract 2; flip the sign; subtract 8; flip the sign;",
+        "token_index": 27,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 3. Work modulo 10. increase the value by 5; subtract 2; flip the sign; subtract 8; flip the sign; flip the sign;",
+        "token_index": 31,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 3. Work modulo 10. increase the value by 5; subtract 2; flip the sign; subtract 8; flip the sign; flip the sign; negate the value;",
+        "token_index": 36,
+        "target": 4
+      }
+    ]
+  },
+  {
+    "id": "debug-13",
+    "prompt": "Start at 3. Work modulo 10. decrease the value by 2; decrease the value by 3; increase the value by 1; flip the sign; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 3. Work modulo 10. decrease the value by 2;",
+        "token_index": 13,
+        "target": 1
+      },
+      {
+        "prefix": "Start at 3. Work modulo 10. decrease the value by 2; decrease the value by 3;",
+        "token_index": 19,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 3. Work modulo 10. decrease the value by 2; decrease the value by 3; increase the value by 1;",
+        "token_index": 25,
+        "target": 9
+      }
+    ]
+  },
+  {
+    "id": "debug-14",
+    "prompt": "Start at 9. Work modulo 10. subtract 1; subtract 6; negate the value; flip the sign; subtract 2; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 9. Work modulo 10. subtract 1;",
+        "token_index": 10,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. subtract 1; subtract 6;",
+        "token_index": 13,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. subtract 1; subtract 6; negate the value;",
+        "token_index": 18,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. subtract 1; subtract 6; negate the value; flip the sign;",
+        "token_index": 22,
+        "target": 2
+      }
+    ]
+  },
+  {
+    "id": "debug-15",
+    "prompt": "Start at 1. Work modulo 10. add 4; increase the value by 4; subtract 8; add 5; decrease the value by 4; increase the value by 5; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 1. Work modulo 10. add 4;",
+        "token_index": 10,
+        "target": 5
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. add 4; increase the value by 4;",
+        "token_index": 16,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. add 4; increase the value by 4; subtract 8;",
+        "token_index": 19,
+        "target": 1
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. add 4; increase the value by 4; subtract 8; add 5;",
+        "token_index": 22,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. add 4; increase the value by 4; subtract 8; add 5; decrease the value by 4;",
+        "token_index": 28,
+        "target": 2
+      }
+    ]
+  },
+  {
+    "id": "debug-16",
+    "prompt": "Start at 4. Work modulo 10. increase the value by 5; decrease the value by 1; subtract 9; subtract 1; decrease the value by 8; add 2; add 6; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 4. Work modulo 10. increase the value by 5;",
+        "token_index": 13,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. increase the value by 5; decrease the value by 1;",
+        "token_index": 19,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. increase the value by 5; decrease the value by 1; subtract 9;",
+        "token_index": 22,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. increase the value by 5; decrease the value by 1; subtract 9; subtract 1;",
+        "token_index": 25,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. increase the value by 5; decrease the value by 1; subtract 9; subtract 1; decrease the value by 8;",
+        "token_index": 31,
+        "target": 0
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. increase the value by 5; decrease the value by 1; subtract 9; subtract 1; decrease the value by 8; add 2;",
+        "token_index": 34,
+        "target": 2
+      }
+    ]
+  },
+  {
+    "id": "debug-17",
+    "prompt": "Start at 0. Work modulo 10. increase the value by 3; increase the value by 4; flip the sign; negate the value; decrease the value by 5; increase the value by 8; add 6; add 3; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 0. Work modulo 10. increase the value by 3;",
+        "token_index": 13,
+        "target": 3
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. increase the value by 3; increase the value by 4;",
+        "token_index": 19,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. increase the value by 3; increase the value by 4; flip the sign;",
+        "token_index": 23,
+        "target": 3
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. increase the value by 3; increase the value by 4; flip the sign; negate the value;",
+        "token_index": 28,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. increase the value by 3; increase the value by 4; flip the sign; negate the value; decrease the value by 5;",
+        "token_index": 34,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. increase the value by 3; increase the value by 4; flip the sign; negate the value; decrease the value by 5; increase the value by 8;",
+        "token_index": 40,
+        "target": 0
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. increase the value by 3; increase the value by 4; flip the sign; negate the value; decrease the value by 5; increase the value by 8; add 6;",
+        "token_index": 43,
+        "target": 6
+      }
+    ]
+  },
+  {
+    "id": "debug-18",
+    "prompt": "Start at 3. Work modulo 10. increase the value by 5; increase the value by 4; negate the value; increase the value by 3; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 3. Work modulo 10. increase the value by 5;",
+        "token_index": 13,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 3. Work modulo 10. increase the value by 5; increase the value by 4;",
+        "token_index": 19,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 3. Work modulo 10. increase the value by 5; increase the value by 4; negate the value;",
+        "token_index": 24,
+        "target": 8
+      }
+    ]
+  },
+  {
+    "id": "debug-19",
+    "prompt": "Start at 4. Work modulo 10. flip the sign; negate the value; flip the sign; subtract 4; decrease the value by 8; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 4. Work modulo 10. flip the sign;",
+        "token_index": 11,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. flip the sign; negate the value;",
+        "token_index": 16,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. flip the sign; negate the value; flip the sign;",
+        "token_index": 20,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. flip the sign; negate the value; flip the sign; subtract 4;",
+        "token_index": 23,
+        "target": 2
+      }
+    ]
+  },
+  {
+    "id": "debug-20",
+    "prompt": "Start at 4. Work modulo 10. flip the sign; add 1; subtract 6; flip the sign; negate the value; subtract 4; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 4. Work modulo 10. flip the sign;",
+        "token_index": 11,
+        "target": 6
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. flip the sign; add 1;",
+        "token_index": 14,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. flip the sign; add 1; subtract 6;",
+        "token_index": 17,
+        "target": 1
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. flip the sign; add 1; subtract 6; flip the sign;",
+        "token_index": 21,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 4. Work modulo 10. flip the sign; add 1; subtract 6; flip the sign; negate the value;",
+        "token_index": 26,
+        "target": 1
+      }
+    ]
+  },
+  {
+    "id": "debug-21",
+    "prompt": "Start at 8. Work modulo 10. decrease the value by 4; subtract 7; add 8; increase the value by 7; decrease the value by 9; decrease the value by 7; negate the value; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 8. Work modulo 10. decrease the value by 4;",
+        "token_index": 13,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 8. Work modulo 10. decrease the value by 4; subtract 7;",
+        "token_index": 16,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 8. Work modulo 10. decrease the value by 4; subtract 7; add 8;",
+        "token_index": 19,
+        "target": 5
+      },
+      {
+        "prefix": "Start at 8. Work modulo 10. decrease the value by 4; subtract 7; add 8; increase the value by 7;",
+        "token_index": 25,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 8. Work modulo 10. decrease the value by 4; subtract 7; add 8; increase the value by 7; decrease the value by 9;",
+        "token_index": 31,
+        "target": 3
+      },
+      {
+        "prefix": "Start at 8. Work modulo 10. decrease the value by 4; subtract 7; add 8; increase the value by 7; decrease the value by 9; decrease the value by 7;",
+        "token_index": 37,
+        "target": 6
+      }
+    ]
+  },
+  {
+    "id": "debug-22",
+    "prompt": "Start at 9. Work modulo 10. increase the value by 3; subtract 7; add 6; increase the value by 9; negate the value; add 8; add 3; increase the value by 7; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 3;",
+        "token_index": 13,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 3; subtract 7;",
+        "token_index": 16,
+        "target": 5
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 3; subtract 7; add 6;",
+        "token_index": 19,
+        "target": 1
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 3; subtract 7; add 6; increase the value by 9;",
+        "token_index": 25,
+        "target": 0
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 3; subtract 7; add 6; increase the value by 9; negate the value;",
+        "token_index": 30,
+        "target": 0
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 3; subtract 7; add 6; increase the value by 9; negate the value; add 8;",
+        "token_index": 33,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. increase the value by 3; subtract 7; add 6; increase the value by 9; negate the value; add 8; add 3;",
+        "token_index": 36,
+        "target": 1
+      }
+    ]
+  },
+  {
+    "id": "debug-23",
+    "prompt": "Start at 2. Work modulo 10. add 6; subtract 9; subtract 9; subtract 9; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 2. Work modulo 10. add 6;",
+        "token_index": 10,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 2. Work modulo 10. add 6; subtract 9;",
+        "token_index": 13,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 2. Work modulo 10. add 6; subtract 9; subtract 9;",
+        "token_index": 16,
+        "target": 0
+      }
+    ]
+  },
+  {
+    "id": "debug-24",
+    "prompt": "Start at 9. Work modulo 10. negate the value; subtract 3; negate the value; add 7; negate the value; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 9. Work modulo 10. negate the value;",
+        "token_index": 12,
+        "target": 1
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. negate the value; subtract 3;",
+        "token_index": 15,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. negate the value; subtract 3; negate the value;",
+        "token_index": 20,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. negate the value; subtract 3; negate the value; add 7;",
+        "token_index": 23,
+        "target": 9
+      }
+    ]
+  },
+  {
+    "id": "debug-25",
+    "prompt": "Start at 0. Work modulo 10. decrease the value by 2; flip the sign; add 2; increase the value by 3; increase the value by 8; increase the value by 1; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 0. Work modulo 10. decrease the value by 2;",
+        "token_index": 13,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. decrease the value by 2; flip the sign;",
+        "token_index": 17,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. decrease the value by 2; flip the sign; add 2;",
+        "token_index": 20,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. decrease the value by 2; flip the sign; add 2; increase the value by 3;",
+        "token_index": 26,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. decrease the value by 2; flip the sign; add 2; increase the value by 3; increase the value by 8;",
+        "token_index": 32,
+        "target": 5
+      }
+    ]
+  },
+  {
+    "id": "debug-26",
+    "prompt": "Start at 1. Work modulo 10. increase the value by 1; decrease the value by 8; subtract 7; increase the value by 3; negate the value; subtract 5; subtract 3; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 1. Work modulo 10. increase the value by 1;",
+        "token_index": 13,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. increase the value by 1; decrease the value by 8;",
+        "token_index": 19,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. increase the value by 1; decrease the value by 8; subtract 7;",
+        "token_index": 22,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. increase the value by 1; decrease the value by 8; subtract 7; increase the value by 3;",
+        "token_index": 28,
+        "target": 0
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. increase the value by 1; decrease the value by 8; subtract 7; increase the value by 3; negate the value;",
+        "token_index": 33,
+        "target": 0
+      },
+      {
+        "prefix": "Start at 1. Work modulo 10. increase the value by 1; decrease the value by 8; subtract 7; increase the value by 3; negate the value; subtract 5;",
+        "token_index": 36,
+        "target": 5
+      }
+    ]
+  },
+  {
+    "id": "debug-27",
+    "prompt": "Start at 9. Work modulo 10. decrease the value by 4; negate the value; negate the value; decrease the value by 2; negate the value; subtract 8; subtract 3; increase the value by 8; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 9. Work modulo 10. decrease the value by 4;",
+        "token_index": 13,
+        "target": 5
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. decrease the value by 4; negate the value;",
+        "token_index": 18,
+        "target": 5
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. decrease the value by 4; negate the value; negate the value;",
+        "token_index": 23,
+        "target": 5
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. decrease the value by 4; negate the value; negate the value; decrease the value by 2;",
+        "token_index": 29,
+        "target": 3
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. decrease the value by 4; negate the value; negate the value; decrease the value by 2; negate the value;",
+        "token_index": 34,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. decrease the value by 4; negate the value; negate the value; decrease the value by 2; negate the value; subtract 8;",
+        "token_index": 37,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 9. Work modulo 10. decrease the value by 4; negate the value; negate the value; decrease the value by 2; negate the value; subtract 8; subtract 3;",
+        "token_index": 40,
+        "target": 6
+      }
+    ]
+  },
+  {
+    "id": "debug-28",
+    "prompt": "Start at 0. Work modulo 10. subtract 3; increase the value by 8; decrease the value by 8; decrease the value by 7; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 0. Work modulo 10. subtract 3;",
+        "token_index": 10,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. subtract 3; increase the value by 8;",
+        "token_index": 16,
+        "target": 5
+      },
+      {
+        "prefix": "Start at 0. Work modulo 10. subtract 3; increase the value by 8; decrease the value by 8;",
+        "token_index": 22,
+        "target": 7
+      }
+    ]
+  },
+  {
+    "id": "debug-29",
+    "prompt": "Start at 7. Work modulo 10. flip the sign; add 4; negate the value; increase the value by 7; decrease the value by 4; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 7. Work modulo 10. flip the sign;",
+        "token_index": 11,
+        "target": 3
+      },
+      {
+        "prefix": "Start at 7. Work modulo 10. flip the sign; add 4;",
+        "token_index": 14,
+        "target": 7
+      },
+      {
+        "prefix": "Start at 7. Work modulo 10. flip the sign; add 4; negate the value;",
+        "token_index": 19,
+        "target": 3
+      },
+      {
+        "prefix": "Start at 7. Work modulo 10. flip the sign; add 4; negate the value; increase the value by 7;",
+        "token_index": 25,
+        "target": 0
+      }
+    ]
+  },
+  {
+    "id": "debug-30",
+    "prompt": "Start at 5. Work modulo 10. add 6; subtract 1; increase the value by 9; decrease the value by 4; flip the sign; add 7; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 5. Work modulo 10. add 6;",
+        "token_index": 10,
+        "target": 1
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. add 6; subtract 1;",
+        "token_index": 13,
+        "target": 0
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. add 6; subtract 1; increase the value by 9;",
+        "token_index": 19,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. add 6; subtract 1; increase the value by 9; decrease the value by 4;",
+        "token_index": 25,
+        "target": 5
+      },
+      {
+        "prefix": "Start at 5. Work modulo 10. add 6; subtract 1; increase the value by 9; decrease the value by 4; flip the sign;",
+        "token_index": 29,
+        "target": 5
+      }
+    ]
+  },
+  {
+    "id": "debug-31",
+    "prompt": "Start at 8. Work modulo 10. increase the value by 4; flip the sign; add 4; increase the value by 9; increase the value by 1; subtract 7; increase the value by 5; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 8. Work modulo 10. increase the value by 4;",
+        "token_index": 13,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 8. Work modulo 10. increase the value by 4; flip the sign;",
+        "token_index": 17,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 8. Work modulo 10. increase the value by 4; flip the sign; add 4;",
+        "token_index": 20,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 8. Work modulo 10. increase the value by 4; flip the sign; add 4; increase the value by 9;",
+        "token_index": 26,
+        "target": 1
+      },
+      {
+        "prefix": "Start at 8. Work modulo 10. increase the value by 4; flip the sign; add 4; increase the value by 9; increase the value by 1;",
+        "token_index": 32,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 8. Work modulo 10. increase the value by 4; flip the sign; add 4; increase the value by 9; increase the value by 1; subtract 7;",
+        "token_index": 35,
+        "target": 5
+      }
+    ]
+  },
+  {
+    "id": "debug-32",
+    "prompt": "Start at 6. Work modulo 10. flip the sign; increase the value by 4; flip the sign; subtract 1; negate the value; subtract 1; increase the value by 6; flip the sign; Answer:",
+    "intermediate": [
+      {
+        "prefix": "Start at 6. Work modulo 10. flip the sign;",
+        "token_index": 11,
+        "target": 4
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. flip the sign; increase the value by 4;",
+        "token_index": 17,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. flip the sign; increase the value by 4; flip the sign;",
+        "token_index": 21,
+        "target": 2
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. flip the sign; increase the value by 4; flip the sign; subtract 1;",
+        "token_index": 24,
+        "target": 1
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. flip the sign; increase the value by 4; flip the sign; subtract 1; negate the value;",
+        "token_index": 29,
+        "target": 9
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. flip the sign; increase the value by 4; flip the sign; subtract 1; negate the value; subtract 1;",
+        "token_index": 32,
+        "target": 8
+      },
+      {
+        "prefix": "Start at 6. Work modulo 10. flip the sign; increase the value by 4; flip the sign; subtract 1; negate the value; subtract 1; increase the value by 6;",
+        "token_index": 38,
+        "target": 4
+      }
+    ]
+  }
+]

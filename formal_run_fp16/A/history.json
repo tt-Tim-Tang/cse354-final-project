@@ -1,0 +1,26 @@
+[
+  {
+    "epoch": 1,
+    "step": 469,
+    "skipped_updates": 0,
+    "training_seconds": 67.82,
+    "valid_correct": 50,
+    "valid_total": 500
+  },
+  {
+    "epoch": 2,
+    "step": 938,
+    "skipped_updates": 0,
+    "training_seconds": 66.83,
+    "valid_correct": 43,
+    "valid_total": 500
+  },
+  {
+    "epoch": 3,
+    "step": 1407,
+    "skipped_updates": 0,
+    "training_seconds": 66.39,
+    "valid_correct": 55,
+    "valid_total": 500
+  }
+]

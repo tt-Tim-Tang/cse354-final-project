@@ -1,0 +1,130 @@
+[
+  {
+    "epoch": 1,
+    "step": 63,
+    "skipped_updates": 0,
+    "training_seconds": 8.0,
+    "valid_correct": 21,
+    "valid_total": 160
+  },
+  {
+    "epoch": 2,
+    "step": 126,
+    "skipped_updates": 0,
+    "training_seconds": 7.14,
+    "valid_correct": 43,
+    "valid_total": 160
+  },
+  {
+    "epoch": 3,
+    "step": 189,
+    "skipped_updates": 0,
+    "training_seconds": 7.06,
+    "valid_correct": 47,
+    "valid_total": 160
+  },
+  {
+    "epoch": 4,
+    "step": 252,
+    "skipped_updates": 0,
+    "training_seconds": 7.38,
+    "valid_correct": 52,
+    "valid_total": 160
+  },
+  {
+    "epoch": 5,
+    "step": 315,
+    "skipped_updates": 0,
+    "training_seconds": 10.47,
+    "valid_correct": 70,
+    "valid_total": 160
+  },
+  {
+    "epoch": 6,
+    "step": 378,
+    "skipped_updates": 0,
+    "training_seconds": 7.12,
+    "valid_correct": 80,
+    "valid_total": 160
+  },
+  {
+    "epoch": 7,
+    "step": 441,
+    "skipped_updates": 0,
+    "training_seconds": 7.25,
+    "valid_correct": 86,
+    "valid_total": 160
+  },
+  {
+    "epoch": 8,
+    "step": 504,
+    "skipped_updates": 0,
+    "training_seconds": 7.29,
+    "valid_correct": 86,
+    "valid_total": 160
+  },
+  {
+    "epoch": 9,
+    "step": 567,
+    "skipped_updates": 0,
+    "training_seconds": 6.74,
+    "valid_correct": 88,
+    "valid_total": 160
+  },
+  {
+    "epoch": 10,
+    "step": 630,
+    "skipped_updates": 0,
+    "training_seconds": 7.09,
+    "valid_correct": 102,
+    "valid_total": 160
+  },
+  {
+    "epoch": 11,
+    "step": 693,
+    "skipped_updates": 0,
+    "training_seconds": 6.99,
+    "valid_correct": 118,
+    "valid_total": 160
+  },
+  {
+    "epoch": 12,
+    "step": 756,
+    "skipped_updates": 0,
+    "training_seconds": 7.07,
+    "valid_correct": 121,
+    "valid_total": 160
+  },
+  {
+    "epoch": 13,
+    "step": 819,
+    "skipped_updates": 0,
+    "training_seconds": 7.35,
+    "valid_correct": 135,
+    "valid_total": 160
+  },
+  {
+    "epoch": 14,
+    "step": 882,
+    "skipped_updates": 0,
+    "training_seconds": 7.44,
+    "valid_correct": 133,
+    "valid_total": 160
+  },
+  {
+    "epoch": 15,
+    "step": 945,
+    "skipped_updates": 0,
+    "training_seconds": 7.08,
+    "valid_correct": 139,
+    "valid_total": 160
+  },
+  {
+    "epoch": 16,
+    "step": 1008,
+    "skipped_updates": 0,
+    "training_seconds": 6.94,
+    "valid_correct": 138,
+    "valid_total": 160
+  }
+]

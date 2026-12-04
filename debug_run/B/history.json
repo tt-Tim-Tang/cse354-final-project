@@ -1,0 +1,121 @@
+[
+  {
+    "epoch": 1,
+    "final_correct": 4,
+    "final_total": 32,
+    "step_correct": 22,
+    "step_total": 156
+  },
+  {
+    "epoch": 5,
+    "final_correct": 3,
+    "final_total": 32,
+    "step_correct": 23,
+    "step_total": 156
+  },
+  {
+    "epoch": 10,
+    "final_correct": 5,
+    "final_total": 32,
+    "step_correct": 29,
+    "step_total": 156
+  },
+  {
+    "epoch": 15,
+    "final_correct": 4,
+    "final_total": 32,
+    "step_correct": 29,
+    "step_total": 156
+  },
+  {
+    "epoch": 20,
+    "final_correct": 7,
+    "final_total": 32,
+    "step_correct": 38,
+    "step_total": 156
+  },
+  {
+    "epoch": 25,
+    "final_correct": 5,
+    "final_total": 32,
+    "step_correct": 43,
+    "step_total": 156
+  },
+  {
+    "epoch": 30,
+    "final_correct": 10,
+    "final_total": 32,
+    "step_correct": 50,
+    "step_total": 156
+  },
+  {
+    "epoch": 35,
+    "final_correct": 13,
+    "final_total": 32,
+    "step_correct": 49,
+    "step_total": 156
+  },
+  {
+    "epoch": 40,
+    "final_correct": 17,
+    "final_total": 32,
+    "step_correct": 47,
+    "step_total": 156
+  },
+  {
+    "epoch": 45,
+    "final_correct": 26,
+    "final_total": 32,
+    "step_correct": 82,
+    "step_total": 156
+  },
+  {
+    "epoch": 50,
+    "final_correct": 29,
+    "final_total": 32,
+    "step_correct": 82,
+    "step_total": 156
+  },
+  {
+    "epoch": 55,
+    "final_correct": 30,
+    "final_total": 32,
+    "step_correct": 80,
+    "step_total": 156
+  },
+  {
+    "epoch": 60,
+    "final_correct": 29,
+    "final_total": 32,
+    "step_correct": 76,
+    "step_total": 156
+  },
+  {
+    "epoch": 65,
+    "final_correct": 31,
+    "final_total": 32,
+    "step_correct": 101,
+    "step_total": 156
+  },
+  {
+    "epoch": 70,
+    "final_correct": 32,
+    "final_total": 32,
+    "step_correct": 99,
+    "step_total": 156
+  },
+  {
+    "epoch": 75,
+    "final_correct": 31,
+    "final_total": 32,
+    "step_correct": 121,
+    "step_total": 156
+  },
+  {
+    "epoch": 80,
+    "final_correct": 32,
+    "final_total": 32,
+    "step_correct": 133,
+    "step_total": 156
+  }
+]

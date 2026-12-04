@@ -1,0 +1,10 @@
+{
+  "verified_english_labels": 17140,
+  "reference_loss": 4.03926420211792,
+  "project_loss": 4.03926420211792,
+  "matching_top_tokens": 8,
+  "max_prefix_abs_difference": 0.001312255859375,
+  "final_loss_first_layer_gradient_norm": 17.47599220275879,
+  "aux_loss_first_layer_gradient_norm": 10.652619361877441,
+  "aux_head_gradient_norm": 157.77162170410156
+}

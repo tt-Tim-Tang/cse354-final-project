@@ -1,0 +1,45 @@
+{
+  "ordinary": {
+    "correct": 0,
+    "total": 90,
+    "no_wrap_correct": 0,
+    "no_wrap_total": 45,
+    "examples": [
+      [
+        "2 + 3 =",
+        " -",
+        5
+      ],
+      [
+        "7 + 7 =",
+        " -",
+        14
+      ]
+    ],
+    "counts": {
+      " -": 90
+    }
+  },
+  "project": {
+    "correct": 9,
+    "total": 90,
+    "no_wrap_correct": 1,
+    "no_wrap_total": 45,
+    "examples": [
+      [
+        "Start at 2. Work modulo 10. add 3; Answer:",
+        " 1",
+        5
+      ],
+      [
+        "Start at 7. Work modulo 10. add 7; Answer:",
+        " 1",
+        4
+      ]
+    ],
+    "counts": {
+      " 1": 88,
+      " 0": 2
+    }
+  }
+}

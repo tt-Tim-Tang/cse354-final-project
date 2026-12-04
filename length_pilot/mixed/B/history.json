@@ -1,0 +1,9 @@
+[
+  {
+    "epoch": 1,
+    "step": 512,
+    "training_seconds": 49.5,
+    "valid_correct": 122,
+    "valid_total": 1130
+  }
+]

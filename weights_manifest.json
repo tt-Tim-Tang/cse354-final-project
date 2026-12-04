@@ -1,0 +1,107 @@
+{
+  "tag": "checkpoints-v1",
+  "files": [
+    {
+      "path": "debug_run/A/model.safetensors",
+      "asset": "debug_run--A--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "74a86b514a3d10d0f69c670fd64eaa1b4c37ec2cda9ce0946f94fb8bf193af88"
+    },
+    {
+      "path": "debug_run/B/model.safetensors",
+      "asset": "debug_run--B--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "0ae2b52b7724b2674de3e44ad31f000d1905fdaccc4b4f6a86946eda7ebfce7b"
+    },
+    {
+      "path": "formal_run/A/model.safetensors",
+      "asset": "formal_run--A--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "62f265079f3fc9e1cae826310721cbef690a0c94b657d4df4b5c942eef200645"
+    },
+    {
+      "path": "formal_run/B/model.safetensors",
+      "asset": "formal_run--B--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "9fb65b4406a80a7c223cc8c4f589b918ba465d91523011cf63c448b8833d55d2"
+    },
+    {
+      "path": "formal_run_fp16/A/model.safetensors",
+      "asset": "formal_run_fp16--A--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "1cf09d3cf5fb8807018d13d829de3e2ebc0845759cdd1733234b31d4994fec39"
+    },
+    {
+      "path": "formal_run_fp16/B/model.safetensors",
+      "asset": "formal_run_fp16--B--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "7cfcfd29e70fa42200c7409b14dc52ec35e73c76a6ba7767a76bea5ed96da516"
+    },
+    {
+      "path": "length_pilot/mixed/A/model.safetensors",
+      "asset": "length_pilot--mixed--A--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "097e993710571657adf567f0a04fa7a1e9fc2b17b1193a340622a2bdbb5407e7"
+    },
+    {
+      "path": "length_pilot/mixed/B/model.safetensors",
+      "asset": "length_pilot--mixed--B--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "470eb91b1f76148eda0eb16d597b522457e93e3840e20762826f07a7771ddfee"
+    },
+    {
+      "path": "length_pilot/original/A/model.safetensors",
+      "asset": "length_pilot--original--A--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "c876280bd3e0bfd04f14d633172fe0e51b6bd1663d511232348a7f739b0d63ca"
+    },
+    {
+      "path": "length_pilot/original/B/model.safetensors",
+      "asset": "length_pilot--original--B--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "f2dc9321853c9c4ec026c32745ae52983d6053eff8598b2e543bdbe0d64ff9e6"
+    },
+    {
+      "path": "pythia-160m/model.safetensors",
+      "asset": "pythia-160m--model.safetensors",
+      "bytes": 374998696,
+      "sha256": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270"
+    },
+    {
+      "path": "short_stage/A/model.safetensors",
+      "asset": "short_stage--A--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "5fda0c0dc8fea56bec1ab4fdaf43b7f65bcf9da3520ac31b37f7dae4d8092d89"
+    },
+    {
+      "path": "short_stage/B/model.safetensors",
+      "asset": "short_stage--B--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "b3be85b14ea3e7a28321540e20fa54fd45b6542c7239f72dd2823470085869f6"
+    },
+    {
+      "path": "short_stage_fp16/A/model.safetensors",
+      "asset": "short_stage_fp16--A--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "891a03d9a796cafe8fb44e496c053733de517c8177ddd1330f50a83b1c988323"
+    },
+    {
+      "path": "short_stage_fp16/B/model.safetensors",
+      "asset": "short_stage_fp16--B--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "70a38d7732c6fedb8a436e37d3419c5954f9c9a23c2052c3444d1a75764ef69d"
+    },
+    {
+      "path": "smoke_run/A/model.safetensors",
+      "asset": "smoke_run--A--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "3b8bff5acbb6e559f858263787da747d6639f722b298baeebe5904f4bdf25f1c"
+    },
+    {
+      "path": "smoke_run/B/model.safetensors",
+      "asset": "smoke_run--B--model.safetensors",
+      "bytes": 649308728,
+      "sha256": "ff6ed17b1c958dd59489a0364f80c346a65ec4c4185a1427fd994f0c697c4ff9"
+    }
+  ]
+}

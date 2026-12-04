@@ -1,0 +1,446 @@
+[
+  {
+    "id": "debug-01",
+    "answer": 7,
+    "emitted": " 7",
+    "correct": true,
+    "step_targets": [
+      4,
+      6,
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-02",
+    "answer": 3,
+    "emitted": " 3",
+    "correct": true,
+    "step_targets": [
+      9,
+      2,
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-03",
+    "answer": 4,
+    "emitted": " 4",
+    "correct": true,
+    "step_targets": [
+      4,
+      6,
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-04",
+    "answer": 0,
+    "emitted": " 0",
+    "correct": true,
+    "step_targets": [
+      8,
+      1,
+      9,
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-05",
+    "answer": 7,
+    "emitted": " 7",
+    "correct": true,
+    "step_targets": [
+      6,
+      4,
+      8,
+      5,
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-06",
+    "answer": 0,
+    "emitted": " 0",
+    "correct": true,
+    "step_targets": [
+      7,
+      9,
+      1,
+      5,
+      0,
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-07",
+    "answer": 5,
+    "emitted": " 5",
+    "correct": true,
+    "step_targets": [
+      6,
+      7,
+      4,
+      6,
+      4,
+      2,
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-08",
+    "answer": 6,
+    "emitted": " 6",
+    "correct": true,
+    "step_targets": [
+      8,
+      2,
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-09",
+    "answer": 3,
+    "emitted": " 3",
+    "correct": true,
+    "step_targets": [
+      6,
+      0,
+      0,
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-10",
+    "answer": 2,
+    "emitted": " 2",
+    "correct": true,
+    "step_targets": [
+      4,
+      6,
+      4,
+      7,
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-11",
+    "answer": 8,
+    "emitted": " 8",
+    "correct": true,
+    "step_targets": [
+      6,
+      4,
+      6,
+      4,
+      8,
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-12",
+    "answer": 7,
+    "emitted": " 7",
+    "correct": true,
+    "step_targets": [
+      8,
+      6,
+      4,
+      6,
+      4,
+      6,
+      4
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-13",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      1,
+      8,
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-14",
+    "answer": 0,
+    "emitted": " 0",
+    "correct": true,
+    "step_targets": [
+      8,
+      2,
+      8,
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-15",
+    "answer": 7,
+    "emitted": " 7",
+    "correct": true,
+    "step_targets": [
+      5,
+      9,
+      1,
+      6,
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-16",
+    "answer": 8,
+    "emitted": " 8",
+    "correct": true,
+    "step_targets": [
+      9,
+      8,
+      9,
+      8,
+      0,
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-17",
+    "answer": 9,
+    "emitted": " 9",
+    "correct": true,
+    "step_targets": [
+      3,
+      7,
+      3,
+      7,
+      2,
+      0,
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-18",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      8,
+      2,
+      8
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-19",
+    "answer": 4,
+    "emitted": " 4",
+    "correct": true,
+    "step_targets": [
+      6,
+      4,
+      6,
+      2
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-20",
+    "answer": 7,
+    "emitted": " 7",
+    "correct": true,
+    "step_targets": [
+      6,
+      7,
+      1,
+      9,
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-21",
+    "answer": 4,
+    "emitted": " 4",
+    "correct": true,
+    "step_targets": [
+      4,
+      7,
+      5,
+      2,
+      3,
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-22",
+    "answer": 8,
+    "emitted": " 8",
+    "correct": true,
+    "step_targets": [
+      2,
+      5,
+      1,
+      0,
+      0,
+      8,
+      1
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-23",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      8,
+      9,
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-24",
+    "answer": 1,
+    "emitted": " 1",
+    "correct": true,
+    "step_targets": [
+      1,
+      8,
+      2,
+      9
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-25",
+    "answer": 6,
+    "emitted": " 6",
+    "correct": true,
+    "step_targets": [
+      8,
+      2,
+      4,
+      7,
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-26",
+    "answer": 2,
+    "emitted": " 2",
+    "correct": true,
+    "step_targets": [
+      2,
+      4,
+      7,
+      0,
+      0,
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-27",
+    "answer": 4,
+    "emitted": " 4",
+    "correct": true,
+    "step_targets": [
+      5,
+      5,
+      5,
+      3,
+      7,
+      9,
+      6
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-28",
+    "answer": 0,
+    "emitted": " 0",
+    "correct": true,
+    "step_targets": [
+      7,
+      5,
+      7
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-29",
+    "answer": 6,
+    "emitted": " 6",
+    "correct": true,
+    "step_targets": [
+      3,
+      7,
+      3,
+      0
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-30",
+    "answer": 2,
+    "emitted": " 2",
+    "correct": true,
+    "step_targets": [
+      1,
+      0,
+      9,
+      5,
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-31",
+    "answer": 0,
+    "emitted": " 0",
+    "correct": true,
+    "step_targets": [
+      2,
+      8,
+      2,
+      1,
+      2,
+      5
+    ],
+    "step_predictions": null
+  },
+  {
+    "id": "debug-32",
+    "answer": 6,
+    "emitted": " 6",
+    "correct": true,
+    "step_targets": [
+      4,
+      8,
+      2,
+      1,
+      9,
+      8,
+      4
+    ],
+    "step_predictions": null
+  }
+]

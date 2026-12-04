@@ -1,0 +1,170 @@
+{
+  "A": {
+    "by_length": {
+      "4": {
+        "correct": 16,
+        "total": 200
+      },
+      "5": {
+        "correct": 20,
+        "total": 200
+      },
+      "6": {
+        "correct": 20,
+        "total": 200
+      },
+      "7": {
+        "correct": 19,
+        "total": 200
+      },
+      "8": {
+        "correct": 23,
+        "total": 200
+      },
+      "9": {
+        "correct": 21,
+        "total": 200
+      },
+      "10": {
+        "correct": 16,
+        "total": 200
+      },
+      "11": {
+        "correct": 25,
+        "total": 200
+      },
+      "12": {
+        "correct": 18,
+        "total": 200
+      },
+      "13": {
+        "correct": 17,
+        "total": 200
+      },
+      "14": {
+        "correct": 20,
+        "total": 200
+      },
+      "15": {
+        "correct": 20,
+        "total": 200
+      },
+      "16": {
+        "correct": 20,
+        "total": 200
+      }
+    },
+    "short": {
+      "correct": 98,
+      "total": 1000
+    },
+    "long": {
+      "correct": 157,
+      "total": 1600
+    },
+    "swap_both": {
+      "correct": 0,
+      "total": 200
+    },
+    "unseen": {
+      "correct": 24,
+      "total": 200
+    },
+    "unseen_original": {
+      "correct": 17,
+      "total": 200
+    },
+    "story": {
+      "correct": 24,
+      "total": 200
+    },
+    "story_original": {
+      "correct": 17,
+      "total": 200
+    }
+  },
+  "B": {
+    "by_length": {
+      "4": {
+        "correct": 34,
+        "total": 200
+      },
+      "5": {
+        "correct": 36,
+        "total": 200
+      },
+      "6": {
+        "correct": 38,
+        "total": 200
+      },
+      "7": {
+        "correct": 33,
+        "total": 200
+      },
+      "8": {
+        "correct": 42,
+        "total": 200
+      },
+      "9": {
+        "correct": 40,
+        "total": 200
+      },
+      "10": {
+        "correct": 34,
+        "total": 200
+      },
+      "11": {
+        "correct": 39,
+        "total": 200
+      },
+      "12": {
+        "correct": 30,
+        "total": 200
+      },
+      "13": {
+        "correct": 19,
+        "total": 200
+      },
+      "14": {
+        "correct": 27,
+        "total": 200
+      },
+      "15": {
+        "correct": 19,
+        "total": 200
+      },
+      "16": {
+        "correct": 25,
+        "total": 200
+      }
+    },
+    "short": {
+      "correct": 183,
+      "total": 1000
+    },
+    "long": {
+      "correct": 233,
+      "total": 1600
+    },
+    "swap_both": {
+      "correct": 3,
+      "total": 200
+    },
+    "unseen": {
+      "correct": 33,
+      "total": 200
+    },
+    "unseen_original": {
+      "correct": 41,
+      "total": 200
+    },
+    "story": {
+      "correct": 23,
+      "total": 200
+    },
+    "story_original": {
+      "correct": 41,
+      "total": 200
+    }
+  }
+}

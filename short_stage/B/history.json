@@ -1,0 +1,30 @@
+[
+  {
+    "epoch": 1,
+    "step": 250,
+    "training_seconds": 23.57,
+    "valid_correct": 14,
+    "valid_total": 160
+  },
+  {
+    "epoch": 2,
+    "step": 500,
+    "training_seconds": 24.33,
+    "valid_correct": 19,
+    "valid_total": 160
+  },
+  {
+    "epoch": 3,
+    "step": 750,
+    "training_seconds": 23.66,
+    "valid_correct": 31,
+    "valid_total": 160
+  },
+  {
+    "epoch": 4,
+    "step": 1000,
+    "training_seconds": 23.54,
+    "valid_correct": 36,
+    "valid_total": 160
+  }
+]
