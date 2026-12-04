@@ -1,0 +1,18 @@
+{
+  "seed": 356,
+  "source_commit": "607c756f35ceafc48e91987e13b27221242fc7f7",
+  "gpu": "Tesla T4",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu128",
+  "cuda_runtime": "12.8",
+  "final_answer_evaluation": "FP32",
+  "intermediate_head_diagnostic": "FP16",
+  "data_sha256": {
+    "story.jsonl": "8d51568b84cbdf2d331cbf8b6bfc61f35a0116d5db51fa04a443429013bd6eda",
+    "swap.jsonl": "27556fbe2aff1dbbcbb33b81d09d9ef2eada7ab446213761c81e898c353353e6",
+    "test.jsonl": "25d415657db254c87cd4eca7b16d713588c3f78e830fbc4dab46ae09b100dccb",
+    "train.jsonl": "ce8d70219a4b4a993a3952750848e7fd9f4b18cdf84259c6f096d050df34ff0e",
+    "unseen.jsonl": "49502b46bb5bcd4b55908130ab2856ad406cc97746be8581512f7e8015fb983e",
+    "valid.jsonl": "6679f8d00c6495d0b0fd3efa7345752c1208493468cb00750a1e7de40cca715a"
+  }
+}
