@@ -1,0 +1,7418 @@
+{
+  "A_LM": {
+    "phrases": {
+      "add 1": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "add 2": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "add 3": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "add 4": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "add 5": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "add 6": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "add 7": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "add 8": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "add 9": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "decrease the value by 1": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "decrease the value by 2": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "decrease the value by 3": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "decrease the value by 4": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          0,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 2,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "decrease the value by 5": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "decrease the value by 6": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "decrease the value by 7": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "decrease the value by 8": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "decrease the value by 9": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 2,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "flip the sign": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "increase the value by 1": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "increase the value by 2": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "increase the value by 3": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "increase the value by 4": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "increase the value by 5": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "increase the value by 6": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "increase the value by 7": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "increase the value by 8": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "increase the value by 9": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 2,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "negate the value": {
+        "guesses": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "raise the result by 1": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "raise the result by 2": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "raise the result by 3": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "raise the result by 4": {
+        "guesses": [
+          0,
+          6,
+          6,
+          6,
+          6,
+          0,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "raise the result by 5": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          0,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 2,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "raise the result by 6": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "raise the result by 7": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "raise the result by 8": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "raise the result by 9": {
+        "guesses": [
+          0,
+          6,
+          6,
+          6,
+          6,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "reflect the pointer across the line through marks 0 and 5": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "reverse its sign": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "subtract 1": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "subtract 2": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "subtract 3": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "subtract 4": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "subtract 5": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "subtract 6": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "subtract 7": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "subtract 8": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "subtract 9": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "take 1 away": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "take 2 away": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "take 3 away": {
+        "guesses": [
+          0,
+          6,
+          0,
+          0,
+          6,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 6,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "take 4 away": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          0,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 2,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "take 5 away": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "take 6 away": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "take 7 away": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "take 8 away": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "take 9 away": {
+        "guesses": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          0,
+          6,
+          6,
+          6,
+          0
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 2,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "turn clockwise 1 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn clockwise 2 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn clockwise 3 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn clockwise 4 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn clockwise 5 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn clockwise 6 marks": {
+        "guesses": [
+          0,
+          6,
+          6,
+          6,
+          6,
+          0,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn clockwise 7 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn clockwise 8 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn clockwise 9 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn counterclockwise 1 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn counterclockwise 2 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn counterclockwise 3 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn counterclockwise 4 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn counterclockwise 5 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn counterclockwise 6 marks": {
+        "guesses": [
+          0,
+          6,
+          6,
+          6,
+          6,
+          0,
+          6,
+          6,
+          6,
+          6
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 2,
+        "runner_up": 2,
+        "tied": 4,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn counterclockwise 7 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn counterclockwise 8 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "turn counterclockwise 9 marks": {
+        "guesses": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 1,
+        "runner_up": 1,
+        "tied": 20,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "scores": {
+      "raw": {
+        "test": {
+          "all": {
+            "correct": 281,
+            "total": 2600
+          }
+        },
+        "swap_both": {
+          "correct": 0,
+          "total": 200
+        },
+        "swap": {
+          "all": {
+            "correct": 32,
+            "total": 400
+          }
+        },
+        "unseen": {
+          "all": {
+            "correct": 15,
+            "total": 200
+          }
+        },
+        "story": {
+          "all": {
+            "correct": 14,
+            "total": 200
+          }
+        },
+        "fresh": {
+          "all": {
+            "correct": 79,
+            "total": 800
+          },
+          "8": {
+            "correct": 24,
+            "total": 200
+          },
+          "16": {
+            "correct": 17,
+            "total": 200
+          },
+          "32": {
+            "correct": 26,
+            "total": 200
+          },
+          "64": {
+            "correct": 12,
+            "total": 200
+          }
+        }
+      },
+      "symmetry": {
+        "test": {
+          "all": {
+            "correct": 262,
+            "total": 2600
+          }
+        },
+        "swap_both": {
+          "correct": 0,
+          "total": 200
+        },
+        "swap": {
+          "all": {
+            "correct": 38,
+            "total": 400
+          }
+        },
+        "unseen": {
+          "all": {
+            "correct": 15,
+            "total": 200
+          }
+        },
+        "story": {
+          "all": {
+            "correct": 18,
+            "total": 200
+          }
+        },
+        "fresh": {
+          "all": {
+            "correct": 81,
+            "total": 800
+          },
+          "8": {
+            "correct": 20,
+            "total": 200
+          },
+          "16": {
+            "correct": 14,
+            "total": 200
+          },
+          "32": {
+            "correct": 21,
+            "total": 200
+          },
+          "64": {
+            "correct": 26,
+            "total": 200
+          }
+        }
+      }
+    }
+  },
+  "fresh_B_direct": {
+    "8": {
+      "correct": 38,
+      "total": 200
+    },
+    "16": {
+      "correct": 24,
+      "total": 200
+    },
+    "32": {
+      "correct": 12,
+      "total": 200
+    },
+    "64": {
+      "correct": 12,
+      "total": 200
+    }
+  },
+  "B_LM": {
+    "phrases": {
+      "add 1": {
+        "guesses": [
+          9,
+          8,
+          9,
+          2,
+          9,
+          2,
+          9,
+          2,
+          9,
+          0
+        ],
+        "a": -1,
+        "b": 9,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "add 2": {
+        "guesses": [
+          2,
+          9,
+          2,
+          1,
+          2,
+          5,
+          2,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "add 3": {
+        "guesses": [
+          3,
+          8,
+          3,
+          0,
+          9,
+          2,
+          9,
+          0,
+          9,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 5,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "add 4": {
+        "guesses": [
+          4,
+          5,
+          4,
+          1,
+          4,
+          9,
+          0,
+          9,
+          0,
+          5
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 3,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "add 5": {
+        "guesses": [
+          5,
+          6,
+          9,
+          2,
+          9,
+          0,
+          9,
+          8,
+          9,
+          8
+        ],
+        "a": -1,
+        "b": 5,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6
+        ]
+      },
+      "add 6": {
+        "guesses": [
+          6,
+          7,
+          2,
+          9,
+          0,
+          9,
+          0,
+          9,
+          0,
+          5
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "add 7": {
+        "guesses": [
+          5,
+          8,
+          9,
+          2,
+          9,
+          8,
+          9,
+          2,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 2,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "add 8": {
+        "guesses": [
+          8,
+          1,
+          8,
+          1,
+          8,
+          9,
+          8,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "add 9": {
+        "guesses": [
+          9,
+          8,
+          9,
+          6,
+          9,
+          8,
+          3,
+          6,
+          9,
+          8
+        ],
+        "a": -1,
+        "b": 9,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "decrease the value by 1": {
+        "guesses": [
+          9,
+          8,
+          9,
+          2,
+          9,
+          8,
+          9,
+          8,
+          9,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 3,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "decrease the value by 2": {
+        "guesses": [
+          2,
+          9,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "decrease the value by 3": {
+        "guesses": [
+          3,
+          8,
+          3,
+          0,
+          9,
+          2,
+          9,
+          2,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 3,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "decrease the value by 4": {
+        "guesses": [
+          4,
+          5,
+          4,
+          1,
+          4,
+          9,
+          6,
+          9,
+          4,
+          5
+        ],
+        "a": -1,
+        "b": 4,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6,
+          5
+        ]
+      },
+      "decrease the value by 5": {
+        "guesses": [
+          5,
+          6,
+          7,
+          6,
+          9,
+          0,
+          9,
+          8,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "decrease the value by 6": {
+        "guesses": [
+          6,
+          7,
+          2,
+          9,
+          0,
+          9,
+          2,
+          9,
+          2,
+          7
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 5,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "decrease the value by 7": {
+        "guesses": [
+          3,
+          8,
+          9,
+          0,
+          9,
+          8,
+          9,
+          2,
+          9,
+          8
+        ],
+        "a": -1,
+        "b": 3,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4
+        ]
+      },
+      "decrease the value by 8": {
+        "guesses": [
+          2,
+          1,
+          2,
+          1,
+          8,
+          1,
+          2,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "decrease the value by 9": {
+        "guesses": [
+          9,
+          8,
+          9,
+          8,
+          3,
+          8,
+          3,
+          8,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 4,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "flip the sign": {
+        "guesses": [
+          0,
+          1,
+          2,
+          9,
+          4,
+          5,
+          6,
+          3,
+          8,
+          9
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 8,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "increase the value by 1": {
+        "guesses": [
+          9,
+          2,
+          9,
+          2,
+          7,
+          8,
+          9,
+          8,
+          9,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "increase the value by 2": {
+        "guesses": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "increase the value by 3": {
+        "guesses": [
+          3,
+          8,
+          3,
+          0,
+          9,
+          2,
+          9,
+          0,
+          9,
+          8
+        ],
+        "a": -1,
+        "b": 7,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8
+        ]
+      },
+      "increase the value by 4": {
+        "guesses": [
+          4,
+          5,
+          4,
+          1,
+          4,
+          9,
+          0,
+          9,
+          8,
+          5
+        ],
+        "a": -1,
+        "b": 6,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7
+        ]
+      },
+      "increase the value by 5": {
+        "guesses": [
+          5,
+          8,
+          7,
+          6,
+          9,
+          0,
+          9,
+          8,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "increase the value by 6": {
+        "guesses": [
+          6,
+          7,
+          2,
+          9,
+          0,
+          9,
+          0,
+          9,
+          2,
+          7
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "increase the value by 7": {
+        "guesses": [
+          3,
+          8,
+          9,
+          0,
+          9,
+          8,
+          9,
+          4,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "increase the value by 8": {
+        "guesses": [
+          8,
+          1,
+          2,
+          1,
+          8,
+          1,
+          2,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 5,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "increase the value by 9": {
+        "guesses": [
+          9,
+          8,
+          9,
+          2,
+          3,
+          8,
+          3,
+          8,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 9,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "negate the value": {
+        "guesses": [
+          2,
+          1,
+          2,
+          9,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 8,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "raise the result by 1": {
+        "guesses": [
+          9,
+          2,
+          9,
+          2,
+          9,
+          2,
+          9,
+          8,
+          9,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "raise the result by 2": {
+        "guesses": [
+          2,
+          9,
+          2,
+          1,
+          2,
+          9,
+          2,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "raise the result by 3": {
+        "guesses": [
+          3,
+          8,
+          3,
+          0,
+          9,
+          2,
+          9,
+          0,
+          9,
+          8
+        ],
+        "a": -1,
+        "b": 7,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8
+        ]
+      },
+      "raise the result by 4": {
+        "guesses": [
+          6,
+          5,
+          4,
+          1,
+          0,
+          9,
+          6,
+          9,
+          0,
+          5
+        ],
+        "a": -1,
+        "b": 4,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6,
+          5
+        ]
+      },
+      "raise the result by 5": {
+        "guesses": [
+          5,
+          6,
+          9,
+          8,
+          9,
+          0,
+          9,
+          8,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "raise the result by 6": {
+        "guesses": [
+          6,
+          7,
+          6,
+          9,
+          0,
+          9,
+          0,
+          9,
+          0,
+          9
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "raise the result by 7": {
+        "guesses": [
+          3,
+          8,
+          9,
+          0,
+          9,
+          8,
+          9,
+          4,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "raise the result by 8": {
+        "guesses": [
+          2,
+          1,
+          2,
+          1,
+          8,
+          1,
+          2,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "raise the result by 9": {
+        "guesses": [
+          9,
+          8,
+          9,
+          8,
+          3,
+          8,
+          3,
+          8,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 4,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "reflect the pointer across the line through marks 0 and 5": {
+        "guesses": [
+          7,
+          6,
+          1,
+          2,
+          9,
+          0,
+          9,
+          8,
+          9,
+          8
+        ],
+        "a": -1,
+        "b": 5,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6
+        ]
+      },
+      "reverse its sign": {
+        "guesses": [
+          0,
+          1,
+          2,
+          9,
+          4,
+          5,
+          5,
+          7,
+          8,
+          9
+        ],
+        "a": 1,
+        "b": 0,
+        "votes": 8,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "subtract 1": {
+        "guesses": [
+          9,
+          8,
+          9,
+          2,
+          9,
+          2,
+          9,
+          8,
+          9,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 4,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "subtract 2": {
+        "guesses": [
+          2,
+          9,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "subtract 3": {
+        "guesses": [
+          3,
+          8,
+          9,
+          0,
+          9,
+          2,
+          9,
+          0,
+          9,
+          6
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 5,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "subtract 4": {
+        "guesses": [
+          4,
+          5,
+          4,
+          1,
+          4,
+          9,
+          6,
+          9,
+          4,
+          5
+        ],
+        "a": -1,
+        "b": 4,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6,
+          5
+        ]
+      },
+      "subtract 5": {
+        "guesses": [
+          5,
+          6,
+          9,
+          6,
+          9,
+          0,
+          9,
+          8,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "subtract 6": {
+        "guesses": [
+          6,
+          5,
+          2,
+          1,
+          6,
+          9,
+          6,
+          9,
+          6,
+          5
+        ],
+        "a": -1,
+        "b": 4,
+        "votes": 5,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6,
+          5
+        ]
+      },
+      "subtract 7": {
+        "guesses": [
+          3,
+          8,
+          9,
+          2,
+          9,
+          8,
+          9,
+          2,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 2,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "subtract 8": {
+        "guesses": [
+          8,
+          1,
+          8,
+          1,
+          8,
+          9,
+          8,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "subtract 9": {
+        "guesses": [
+          9,
+          6,
+          9,
+          6,
+          9,
+          8,
+          9,
+          6,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 4,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "take 1 away": {
+        "guesses": [
+          9,
+          8,
+          9,
+          2,
+          9,
+          2,
+          9,
+          2,
+          9,
+          0
+        ],
+        "a": -1,
+        "b": 9,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "take 2 away": {
+        "guesses": [
+          2,
+          9,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          9
+        ],
+        "a": 1,
+        "b": 8,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 2,
+        "mapping": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "take 3 away": {
+        "guesses": [
+          3,
+          8,
+          3,
+          0,
+          9,
+          2,
+          9,
+          2,
+          9,
+          2
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 3,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "take 4 away": {
+        "guesses": [
+          4,
+          5,
+          4,
+          1,
+          4,
+          9,
+          6,
+          9,
+          4,
+          5
+        ],
+        "a": -1,
+        "b": 4,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6,
+          5
+        ]
+      },
+      "take 5 away": {
+        "guesses": [
+          5,
+          6,
+          9,
+          6,
+          9,
+          0,
+          9,
+          8,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "take 6 away": {
+        "guesses": [
+          6,
+          5,
+          2,
+          9,
+          6,
+          9,
+          6,
+          9,
+          2,
+          5
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 4,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "take 7 away": {
+        "guesses": [
+          3,
+          8,
+          3,
+          2,
+          9,
+          8,
+          9,
+          2,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 3,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "take 8 away": {
+        "guesses": [
+          8,
+          9,
+          2,
+          1,
+          8,
+          1,
+          8,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "take 9 away": {
+        "guesses": [
+          9,
+          8,
+          9,
+          2,
+          9,
+          8,
+          9,
+          8,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 9,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 2,
+        "mapping": [
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "turn clockwise 1 marks": {
+        "guesses": [
+          9,
+          2,
+          9,
+          2,
+          9,
+          2,
+          9,
+          8,
+          1,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 3,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "turn clockwise 2 marks": {
+        "guesses": [
+          2,
+          9,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "turn clockwise 3 marks": {
+        "guesses": [
+          3,
+          8,
+          3,
+          4,
+          9,
+          2,
+          9,
+          2,
+          3,
+          2
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 2,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "turn clockwise 4 marks": {
+        "guesses": [
+          4,
+          5,
+          4,
+          1,
+          0,
+          9,
+          0,
+          9,
+          8,
+          5
+        ],
+        "a": -1,
+        "b": 4,
+        "votes": 5,
+        "runner_up": 5,
+        "tied": 2,
+        "mapping": [
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6,
+          5
+        ]
+      },
+      "turn clockwise 5 marks": {
+        "guesses": [
+          5,
+          6,
+          3,
+          8,
+          9,
+          0,
+          9,
+          6,
+          9,
+          6
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 5,
+        "runner_up": 5,
+        "tied": 2,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "turn clockwise 6 marks": {
+        "guesses": [
+          4,
+          5,
+          2,
+          9,
+          0,
+          9,
+          0,
+          9,
+          8,
+          5
+        ],
+        "a": -1,
+        "b": 4,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6,
+          5
+        ]
+      },
+      "turn clockwise 7 marks": {
+        "guesses": [
+          7,
+          8,
+          3,
+          2,
+          9,
+          8,
+          9,
+          0,
+          9,
+          8
+        ],
+        "a": -1,
+        "b": 7,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8
+        ]
+      },
+      "turn clockwise 8 marks": {
+        "guesses": [
+          8,
+          1,
+          8,
+          1,
+          8,
+          1,
+          8,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "turn clockwise 9 marks": {
+        "guesses": [
+          9,
+          8,
+          9,
+          8,
+          9,
+          2,
+          3,
+          2,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "turn counterclockwise 1 marks": {
+        "guesses": [
+          9,
+          2,
+          9,
+          2,
+          9,
+          2,
+          9,
+          2,
+          1,
+          0
+        ],
+        "a": -1,
+        "b": 9,
+        "votes": 4,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "turn counterclockwise 2 marks": {
+        "guesses": [
+          2,
+          9,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "turn counterclockwise 3 marks": {
+        "guesses": [
+          3,
+          8,
+          3,
+          0,
+          9,
+          2,
+          9,
+          2,
+          3,
+          2
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 3,
+        "runner_up": 3,
+        "tied": 4,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "turn counterclockwise 4 marks": {
+        "guesses": [
+          4,
+          5,
+          4,
+          1,
+          4,
+          9,
+          0,
+          1,
+          4,
+          5
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "turn counterclockwise 5 marks": {
+        "guesses": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          9,
+          6,
+          9,
+          6
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "turn counterclockwise 6 marks": {
+        "guesses": [
+          6,
+          7,
+          2,
+          9,
+          0,
+          9,
+          0,
+          9,
+          8,
+          5
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "turn counterclockwise 7 marks": {
+        "guesses": [
+          7,
+          8,
+          3,
+          2,
+          9,
+          8,
+          9,
+          8,
+          9,
+          8
+        ],
+        "a": -1,
+        "b": 5,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6
+        ]
+      },
+      "turn counterclockwise 8 marks": {
+        "guesses": [
+          8,
+          1,
+          8,
+          1,
+          8,
+          1,
+          8,
+          1,
+          0,
+          9
+        ],
+        "a": -1,
+        "b": 8,
+        "votes": 4,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9
+        ]
+      },
+      "turn counterclockwise 9 marks": {
+        "guesses": [
+          9,
+          8,
+          9,
+          2,
+          9,
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "a": -1,
+        "b": 9,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    },
+    "scores": {
+      "raw": {
+        "test": {
+          "all": {
+            "correct": 506,
+            "total": 2600
+          }
+        },
+        "swap_both": {
+          "correct": 2,
+          "total": 200
+        },
+        "swap": {
+          "all": {
+            "correct": 92,
+            "total": 400
+          }
+        },
+        "unseen": {
+          "all": {
+            "correct": 37,
+            "total": 200
+          }
+        },
+        "story": {
+          "all": {
+            "correct": 21,
+            "total": 200
+          }
+        },
+        "fresh": {
+          "all": {
+            "correct": 163,
+            "total": 800
+          },
+          "8": {
+            "correct": 37,
+            "total": 200
+          },
+          "16": {
+            "correct": 44,
+            "total": 200
+          },
+          "32": {
+            "correct": 38,
+            "total": 200
+          },
+          "64": {
+            "correct": 44,
+            "total": 200
+          }
+        }
+      },
+      "symmetry": {
+        "test": {
+          "all": {
+            "correct": 551,
+            "total": 2600
+          }
+        },
+        "swap_both": {
+          "correct": 0,
+          "total": 200
+        },
+        "swap": {
+          "all": {
+            "correct": 82,
+            "total": 400
+          }
+        },
+        "unseen": {
+          "all": {
+            "correct": 41,
+            "total": 200
+          }
+        },
+        "story": {
+          "all": {
+            "correct": 20,
+            "total": 200
+          }
+        },
+        "fresh": {
+          "all": {
+            "correct": 171,
+            "total": 800
+          },
+          "8": {
+            "correct": 46,
+            "total": 200
+          },
+          "16": {
+            "correct": 40,
+            "total": 200
+          },
+          "32": {
+            "correct": 36,
+            "total": 200
+          },
+          "64": {
+            "correct": 49,
+            "total": 200
+          }
+        }
+      }
+    }
+  },
+  "B_aux": {
+    "phrases": {
+      "add 1": {
+        "guesses": [
+          1,
+          2,
+          1,
+          4,
+          5,
+          6,
+          5,
+          8,
+          5,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 7,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "add 2": {
+        "guesses": [
+          2,
+          3,
+          0,
+          1,
+          6,
+          7,
+          4,
+          9,
+          0,
+          7
+        ],
+        "a": 1,
+        "b": 2,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1
+        ]
+      },
+      "add 3": {
+        "guesses": [
+          3,
+          4,
+          5,
+          6,
+          1,
+          2,
+          1,
+          4,
+          5,
+          4
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "add 4": {
+        "guesses": [
+          4,
+          5,
+          6,
+          7,
+          0,
+          9,
+          0,
+          1,
+          2,
+          5
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 8,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "add 5": {
+        "guesses": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "add 6": {
+        "guesses": [
+          6,
+          5,
+          8,
+          7,
+          0,
+          1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "add 7": {
+        "guesses": [
+          7,
+          8,
+          5,
+          6,
+          1,
+          2,
+          1,
+          4,
+          5,
+          2
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "add 8": {
+        "guesses": [
+          8,
+          9,
+          0,
+          5,
+          6,
+          7,
+          4,
+          5,
+          0,
+          1
+        ],
+        "a": 1,
+        "b": 2,
+        "votes": 5,
+        "runner_up": 5,
+        "tied": 2,
+        "mapping": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1
+        ]
+      },
+      "add 9": {
+        "guesses": [
+          9,
+          2,
+          3,
+          2,
+          5,
+          6,
+          5,
+          8,
+          5,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 6,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "decrease the value by 1": {
+        "guesses": [
+          9,
+          0,
+          1,
+          4,
+          5,
+          6,
+          5,
+          8,
+          1,
+          8
+        ],
+        "a": 1,
+        "b": 9,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "decrease the value by 2": {
+        "guesses": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "a": 1,
+        "b": 8,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "decrease the value by 3": {
+        "guesses": [
+          7,
+          8,
+          5,
+          6,
+          1,
+          2,
+          1,
+          4,
+          5,
+          6
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 7,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "decrease the value by 4": {
+        "guesses": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "decrease the value by 5": {
+        "guesses": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "decrease the value by 6": {
+        "guesses": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "decrease the value by 7": {
+        "guesses": [
+          3,
+          4,
+          5,
+          6,
+          1,
+          8,
+          1,
+          0,
+          1,
+          2
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 8,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "decrease the value by 8": {
+        "guesses": [
+          2,
+          3,
+          4,
+          5,
+          2,
+          7,
+          4,
+          5,
+          0,
+          1
+        ],
+        "a": 1,
+        "b": 2,
+        "votes": 7,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1
+        ]
+      },
+      "decrease the value by 9": {
+        "guesses": [
+          1,
+          2,
+          3,
+          2,
+          5,
+          6,
+          5,
+          6,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "flip the sign": {
+        "guesses": [
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "a": -1,
+        "b": 0,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "increase the value by 1": {
+        "guesses": [
+          9,
+          2,
+          1,
+          4,
+          5,
+          6,
+          5,
+          8,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "increase the value by 2": {
+        "guesses": [
+          2,
+          3,
+          4,
+          1,
+          6,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "a": 1,
+        "b": 8,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "increase the value by 3": {
+        "guesses": [
+          3,
+          8,
+          5,
+          6,
+          1,
+          2,
+          1,
+          4,
+          5,
+          6
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 6,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "increase the value by 4": {
+        "guesses": [
+          4,
+          5,
+          6,
+          7,
+          0,
+          9,
+          2,
+          3,
+          2,
+          5
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "increase the value by 5": {
+        "guesses": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "increase the value by 6": {
+        "guesses": [
+          6,
+          5,
+          8,
+          7,
+          0,
+          1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "increase the value by 7": {
+        "guesses": [
+          7,
+          8,
+          5,
+          6,
+          1,
+          8,
+          1,
+          0,
+          5,
+          8
+        ],
+        "a": -1,
+        "b": 7,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8
+        ]
+      },
+      "increase the value by 8": {
+        "guesses": [
+          8,
+          3,
+          4,
+          5,
+          2,
+          7,
+          4,
+          5,
+          6,
+          1
+        ],
+        "a": 1,
+        "b": 2,
+        "votes": 5,
+        "runner_up": 5,
+        "tied": 2,
+        "mapping": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1
+        ]
+      },
+      "increase the value by 9": {
+        "guesses": [
+          9,
+          0,
+          3,
+          2,
+          5,
+          6,
+          5,
+          6,
+          9,
+          8
+        ],
+        "a": 1,
+        "b": 9,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "negate the value": {
+        "guesses": [
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "a": -1,
+        "b": 0,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "raise the result by 1": {
+        "guesses": [
+          9,
+          0,
+          1,
+          4,
+          5,
+          6,
+          5,
+          8,
+          9,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "raise the result by 2": {
+        "guesses": [
+          8,
+          9,
+          0,
+          1,
+          6,
+          3,
+          4,
+          5,
+          0,
+          7
+        ],
+        "a": 1,
+        "b": 8,
+        "votes": 8,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "raise the result by 3": {
+        "guesses": [
+          7,
+          4,
+          5,
+          6,
+          1,
+          8,
+          1,
+          4,
+          5,
+          4
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "raise the result by 4": {
+        "guesses": [
+          6,
+          5,
+          8,
+          9,
+          0,
+          9,
+          2,
+          3,
+          2,
+          5
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 7,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "raise the result by 5": {
+        "guesses": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "raise the result by 6": {
+        "guesses": [
+          4,
+          5,
+          8,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 9,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "raise the result by 7": {
+        "guesses": [
+          3,
+          4,
+          5,
+          6,
+          1,
+          8,
+          1,
+          0,
+          1,
+          2
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 8,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "raise the result by 8": {
+        "guesses": [
+          2,
+          3,
+          0,
+          5,
+          2,
+          7,
+          4,
+          5,
+          0,
+          1
+        ],
+        "a": 1,
+        "b": 2,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1
+        ]
+      },
+      "raise the result by 9": {
+        "guesses": [
+          1,
+          0,
+          1,
+          4,
+          5,
+          6,
+          5,
+          6,
+          9,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "reflect the pointer across the line through marks 0 and 5": {
+        "guesses": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          9,
+          2,
+          3,
+          4
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 9,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reverse its sign": {
+        "guesses": [
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "a": -1,
+        "b": 0,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "subtract 1": {
+        "guesses": [
+          9,
+          0,
+          3,
+          4,
+          5,
+          6,
+          5,
+          6,
+          3,
+          8
+        ],
+        "a": 1,
+        "b": 9,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "subtract 2": {
+        "guesses": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          0,
+          7
+        ],
+        "a": 1,
+        "b": 8,
+        "votes": 9,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "subtract 3": {
+        "guesses": [
+          7,
+          8,
+          5,
+          0,
+          9,
+          2,
+          3,
+          4,
+          5,
+          4
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 7,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "subtract 4": {
+        "guesses": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "subtract 5": {
+        "guesses": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "subtract 6": {
+        "guesses": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "subtract 7": {
+        "guesses": [
+          3,
+          4,
+          5,
+          6,
+          9,
+          8,
+          9,
+          0,
+          9,
+          2
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 8,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "subtract 8": {
+        "guesses": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          4,
+          5,
+          0,
+          1
+        ],
+        "a": 1,
+        "b": 2,
+        "votes": 8,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1
+        ]
+      },
+      "subtract 9": {
+        "guesses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          5,
+          6,
+          3,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 7,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "take 1 away": {
+        "guesses": [
+          9,
+          0,
+          1,
+          4,
+          5,
+          4,
+          5,
+          8,
+          9,
+          2
+        ],
+        "a": 1,
+        "b": 9,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "take 2 away": {
+        "guesses": [
+          8,
+          9,
+          0,
+          9,
+          2,
+          7,
+          4,
+          9,
+          4,
+          1
+        ],
+        "a": 1,
+        "b": 8,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "take 3 away": {
+        "guesses": [
+          7,
+          8,
+          5,
+          0,
+          1,
+          8,
+          1,
+          4,
+          5,
+          4
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "take 4 away": {
+        "guesses": [
+          6,
+          9,
+          8,
+          9,
+          0,
+          1,
+          2,
+          1,
+          4,
+          1
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 7,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "take 5 away": {
+        "guesses": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 10,
+        "runner_up": 2,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "take 6 away": {
+        "guesses": [
+          4,
+          7,
+          8,
+          9,
+          8,
+          9,
+          0,
+          1,
+          2,
+          5
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "take 7 away": {
+        "guesses": [
+          3,
+          4,
+          5,
+          0,
+          1,
+          8,
+          1,
+          0,
+          1,
+          2
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 7,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "take 8 away": {
+        "guesses": [
+          2,
+          9,
+          4,
+          9,
+          2,
+          7,
+          4,
+          5,
+          0,
+          1
+        ],
+        "a": 1,
+        "b": 2,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1
+        ]
+      },
+      "take 9 away": {
+        "guesses": [
+          1,
+          2,
+          1,
+          2,
+          5,
+          4,
+          5,
+          8,
+          5,
+          2
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 4,
+        "runner_up": 4,
+        "tied": 2,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "turn clockwise 1 marks": {
+        "guesses": [
+          9,
+          8,
+          1,
+          4,
+          5,
+          4,
+          5,
+          6,
+          9,
+          2
+        ],
+        "a": 1,
+        "b": 9,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "turn clockwise 2 marks": {
+        "guesses": [
+          8,
+          9,
+          8,
+          9,
+          2,
+          7,
+          2,
+          9,
+          4,
+          1
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 4,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "turn clockwise 3 marks": {
+        "guesses": [
+          7,
+          8,
+          5,
+          0,
+          1,
+          8,
+          1,
+          0,
+          5,
+          2
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "turn clockwise 4 marks": {
+        "guesses": [
+          6,
+          9,
+          8,
+          9,
+          8,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "turn clockwise 5 marks": {
+        "guesses": [
+          5,
+          4,
+          7,
+          8,
+          9,
+          0,
+          1,
+          8,
+          3,
+          4
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 8,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "turn clockwise 6 marks": {
+        "guesses": [
+          4,
+          9,
+          8,
+          9,
+          8,
+          1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 6,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "turn clockwise 7 marks": {
+        "guesses": [
+          3,
+          8,
+          5,
+          6,
+          1,
+          8,
+          1,
+          0,
+          1,
+          2
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 7,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "turn clockwise 8 marks": {
+        "guesses": [
+          2,
+          9,
+          8,
+          9,
+          2,
+          7,
+          4,
+          5,
+          4,
+          1
+        ],
+        "a": -1,
+        "b": 2,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3
+        ]
+      },
+      "turn clockwise 9 marks": {
+        "guesses": [
+          1,
+          2,
+          3,
+          8,
+          5,
+          4,
+          5,
+          6,
+          3,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      },
+      "turn counterclockwise 1 marks": {
+        "guesses": [
+          9,
+          0,
+          1,
+          2,
+          5,
+          4,
+          5,
+          8,
+          9,
+          2
+        ],
+        "a": 1,
+        "b": 9,
+        "votes": 6,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "turn counterclockwise 2 marks": {
+        "guesses": [
+          8,
+          9,
+          8,
+          9,
+          2,
+          7,
+          4,
+          5,
+          4,
+          1
+        ],
+        "a": 1,
+        "b": 8,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "turn counterclockwise 3 marks": {
+        "guesses": [
+          7,
+          8,
+          5,
+          0,
+          1,
+          8,
+          1,
+          4,
+          5,
+          2
+        ],
+        "a": 1,
+        "b": 7,
+        "votes": 6,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "turn counterclockwise 4 marks": {
+        "guesses": [
+          6,
+          9,
+          8,
+          9,
+          6,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "a": 1,
+        "b": 6,
+        "votes": 5,
+        "runner_up": 5,
+        "tied": 2,
+        "mapping": [
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "turn counterclockwise 5 marks": {
+        "guesses": [
+          5,
+          4,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "a": 1,
+        "b": 5,
+        "votes": 9,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "turn counterclockwise 6 marks": {
+        "guesses": [
+          4,
+          9,
+          8,
+          9,
+          8,
+          1,
+          0,
+          1,
+          2,
+          5
+        ],
+        "a": 1,
+        "b": 4,
+        "votes": 5,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "turn counterclockwise 7 marks": {
+        "guesses": [
+          3,
+          4,
+          5,
+          6,
+          1,
+          8,
+          1,
+          0,
+          1,
+          2
+        ],
+        "a": 1,
+        "b": 3,
+        "votes": 8,
+        "runner_up": 3,
+        "tied": 1,
+        "mapping": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ]
+      },
+      "turn counterclockwise 8 marks": {
+        "guesses": [
+          2,
+          9,
+          8,
+          9,
+          6,
+          7,
+          4,
+          5,
+          4,
+          1
+        ],
+        "a": -1,
+        "b": 0,
+        "votes": 5,
+        "runner_up": 5,
+        "tied": 2,
+        "mapping": [
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "turn counterclockwise 9 marks": {
+        "guesses": [
+          1,
+          2,
+          3,
+          8,
+          5,
+          4,
+          5,
+          8,
+          1,
+          0
+        ],
+        "a": 1,
+        "b": 1,
+        "votes": 6,
+        "runner_up": 4,
+        "tied": 1,
+        "mapping": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ]
+      }
+    },
+    "scores": {
+      "raw": {
+        "test": {
+          "all": {
+            "correct": 725,
+            "total": 2600
+          }
+        },
+        "swap_both": {
+          "correct": 15,
+          "total": 200
+        },
+        "swap": {
+          "all": {
+            "correct": 100,
+            "total": 400
+          }
+        },
+        "unseen": {
+          "all": {
+            "correct": 40,
+            "total": 200
+          }
+        },
+        "story": {
+          "all": {
+            "correct": 17,
+            "total": 200
+          }
+        },
+        "fresh": {
+          "all": {
+            "correct": 189,
+            "total": 800
+          },
+          "8": {
+            "correct": 62,
+            "total": 200
+          },
+          "16": {
+            "correct": 43,
+            "total": 200
+          },
+          "32": {
+            "correct": 45,
+            "total": 200
+          },
+          "64": {
+            "correct": 39,
+            "total": 200
+          }
+        }
+      },
+      "symmetry": {
+        "test": {
+          "all": {
+            "correct": 870,
+            "total": 2600
+          }
+        },
+        "swap_both": {
+          "correct": 69,
+          "total": 200
+        },
+        "swap": {
+          "all": {
+            "correct": 153,
+            "total": 400
+          }
+        },
+        "unseen": {
+          "all": {
+            "correct": 71,
+            "total": 200
+          }
+        },
+        "story": {
+          "all": {
+            "correct": 28,
+            "total": 200
+          }
+        },
+        "fresh": {
+          "all": {
+            "correct": 207,
+            "total": 800
+          },
+          "8": {
+            "correct": 69,
+            "total": 200
+          },
+          "16": {
+            "correct": 55,
+            "total": 200
+          },
+          "32": {
+            "correct": 38,
+            "total": 200
+          },
+          "64": {
+            "correct": 45,
+            "total": 200
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "A": {
+    "4-8": {
+      "total": 1000,
+      "exact": 97,
+      "exact_rate": 0.097,
+      "parity": 506,
+      "parity_rate": 0.506,
+      "exact_given_parity": 0.191699604743083,
+      "mod5": 206,
+      "mod5_rate": 0.206
+    },
+    "9-12": {
+      "total": 800,
+      "exact": 101,
+      "exact_rate": 0.12625,
+      "parity": 389,
+      "parity_rate": 0.48625,
+      "exact_given_parity": 0.2596401028277635,
+      "mod5": 192,
+      "mod5_rate": 0.24
+    },
+    "13-16": {
+      "total": 800,
+      "exact": 80,
+      "exact_rate": 0.1,
+      "parity": 391,
+      "parity_rate": 0.48875,
+      "exact_given_parity": 0.20460358056265984,
+      "mod5": 165,
+      "mod5_rate": 0.20625
+    },
+    "all_2600": {
+      "total": 2600,
+      "exact": 278,
+      "exact_rate": 0.10692307692307693,
+      "parity": 1286,
+      "parity_rate": 0.4946153846153846,
+      "exact_given_parity": 0.2161741835147745,
+      "mod5": 563,
+      "mod5_rate": 0.21653846153846154
+    },
+    "unseen": {
+      "total": 200,
+      "exact": 10,
+      "exact_rate": 0.05,
+      "parity": 102,
+      "parity_rate": 0.51,
+      "exact_given_parity": 0.09803921568627451,
+      "mod5": 33,
+      "mod5_rate": 0.165
+    },
+    "story": {
+      "total": 200,
+      "exact": 22,
+      "exact_rate": 0.11,
+      "parity": 112,
+      "parity_rate": 0.56,
+      "exact_given_parity": 0.19642857142857142,
+      "mod5": 39,
+      "mod5_rate": 0.195
+    },
+    "by_length": {
+      "4": {
+        "total": 200,
+        "exact": 22,
+        "exact_rate": 0.11,
+        "parity": 104,
+        "parity_rate": 0.52,
+        "exact_given_parity": 0.21153846153846154,
+        "mod5": 39,
+        "mod5_rate": 0.195
+      },
+      "5": {
+        "total": 200,
+        "exact": 21,
+        "exact_rate": 0.105,
+        "parity": 108,
+        "parity_rate": 0.54,
+        "exact_given_parity": 0.19444444444444445,
+        "mod5": 35,
+        "mod5_rate": 0.175
+      },
+      "6": {
+        "total": 200,
+        "exact": 14,
+        "exact_rate": 0.07,
+        "parity": 99,
+        "parity_rate": 0.495,
+        "exact_given_parity": 0.1414141414141414,
+        "mod5": 39,
+        "mod5_rate": 0.195
+      },
+      "7": {
+        "total": 200,
+        "exact": 27,
+        "exact_rate": 0.135,
+        "parity": 99,
+        "parity_rate": 0.495,
+        "exact_given_parity": 0.2727272727272727,
+        "mod5": 50,
+        "mod5_rate": 0.25
+      },
+      "8": {
+        "total": 200,
+        "exact": 13,
+        "exact_rate": 0.065,
+        "parity": 96,
+        "parity_rate": 0.48,
+        "exact_given_parity": 0.13541666666666666,
+        "mod5": 43,
+        "mod5_rate": 0.215
+      },
+      "9": {
+        "total": 200,
+        "exact": 28,
+        "exact_rate": 0.14,
+        "parity": 108,
+        "parity_rate": 0.54,
+        "exact_given_parity": 0.25925925925925924,
+        "mod5": 44,
+        "mod5_rate": 0.22
+      },
+      "10": {
+        "total": 200,
+        "exact": 22,
+        "exact_rate": 0.11,
+        "parity": 96,
+        "parity_rate": 0.48,
+        "exact_given_parity": 0.22916666666666666,
+        "mod5": 42,
+        "mod5_rate": 0.21
+      },
+      "11": {
+        "total": 200,
+        "exact": 24,
+        "exact_rate": 0.12,
+        "parity": 103,
+        "parity_rate": 0.515,
+        "exact_given_parity": 0.23300970873786409,
+        "mod5": 50,
+        "mod5_rate": 0.25
+      },
+      "12": {
+        "total": 200,
+        "exact": 27,
+        "exact_rate": 0.135,
+        "parity": 82,
+        "parity_rate": 0.41,
+        "exact_given_parity": 0.32926829268292684,
+        "mod5": 56,
+        "mod5_rate": 0.28
+      },
+      "13": {
+        "total": 200,
+        "exact": 20,
+        "exact_rate": 0.1,
+        "parity": 92,
+        "parity_rate": 0.46,
+        "exact_given_parity": 0.21739130434782608,
+        "mod5": 37,
+        "mod5_rate": 0.185
+      },
+      "14": {
+        "total": 200,
+        "exact": 25,
+        "exact_rate": 0.125,
+        "parity": 101,
+        "parity_rate": 0.505,
+        "exact_given_parity": 0.24752475247524752,
+        "mod5": 51,
+        "mod5_rate": 0.255
+      },
+      "15": {
+        "total": 200,
+        "exact": 18,
+        "exact_rate": 0.09,
+        "parity": 96,
+        "parity_rate": 0.48,
+        "exact_given_parity": 0.1875,
+        "mod5": 42,
+        "mod5_rate": 0.21
+      },
+      "16": {
+        "total": 200,
+        "exact": 17,
+        "exact_rate": 0.085,
+        "parity": 102,
+        "parity_rate": 0.51,
+        "exact_given_parity": 0.16666666666666666,
+        "mod5": 35,
+        "mod5_rate": 0.175
+      }
+    },
+    "swap": {
+      "total": 200,
+      "swap_both": 1,
+      "swap_both_rate": 0.005,
+      "swap_both_parity": 99,
+      "swap_both_parity_rate": 0.495,
+      "swap_same_pred": 186,
+      "swap_same_pred_rate": 0.93
+    }
+  },
+  "B": {
+    "4-8": {
+      "total": 1000,
+      "exact": 214,
+      "exact_rate": 0.214,
+      "parity": 993,
+      "parity_rate": 0.993,
+      "exact_given_parity": 0.21550855991943604,
+      "mod5": 215,
+      "mod5_rate": 0.215
+    },
+    "9-12": {
+      "total": 800,
+      "exact": 139,
+      "exact_rate": 0.17375,
+      "parity": 681,
+      "parity_rate": 0.85125,
+      "exact_given_parity": 0.20411160058737152,
+      "mod5": 163,
+      "mod5_rate": 0.20375
+    },
+    "13-16": {
+      "total": 800,
+      "exact": 86,
+      "exact_rate": 0.1075,
+      "parity": 491,
+      "parity_rate": 0.61375,
+      "exact_given_parity": 0.17515274949083504,
+      "mod5": 141,
+      "mod5_rate": 0.17625
+    },
+    "all_2600": {
+      "total": 2600,
+      "exact": 439,
+      "exact_rate": 0.16884615384615384,
+      "parity": 2165,
+      "parity_rate": 0.8326923076923077,
+      "exact_given_parity": 0.20277136258660508,
+      "mod5": 519,
+      "mod5_rate": 0.1996153846153846
+    },
+    "unseen": {
+      "total": 200,
+      "exact": 36,
+      "exact_rate": 0.18,
+      "parity": 191,
+      "parity_rate": 0.955,
+      "exact_given_parity": 0.18848167539267016,
+      "mod5": 38,
+      "mod5_rate": 0.19
+    },
+    "story": {
+      "total": 200,
+      "exact": 23,
+      "exact_rate": 0.115,
+      "parity": 110,
+      "parity_rate": 0.55,
+      "exact_given_parity": 0.20909090909090908,
+      "mod5": 43,
+      "mod5_rate": 0.215
+    },
+    "by_length": {
+      "4": {
+        "total": 200,
+        "exact": 47,
+        "exact_rate": 0.235,
+        "parity": 200,
+        "parity_rate": 1.0,
+        "exact_given_parity": 0.235,
+        "mod5": 47,
+        "mod5_rate": 0.235
+      },
+      "5": {
+        "total": 200,
+        "exact": 36,
+        "exact_rate": 0.18,
+        "parity": 200,
+        "parity_rate": 1.0,
+        "exact_given_parity": 0.18,
+        "mod5": 36,
+        "mod5_rate": 0.18
+      },
+      "6": {
+        "total": 200,
+        "exact": 39,
+        "exact_rate": 0.195,
+        "parity": 199,
+        "parity_rate": 0.995,
+        "exact_given_parity": 0.19597989949748743,
+        "mod5": 39,
+        "mod5_rate": 0.195
+      },
+      "7": {
+        "total": 200,
+        "exact": 45,
+        "exact_rate": 0.225,
+        "parity": 199,
+        "parity_rate": 0.995,
+        "exact_given_parity": 0.22613065326633167,
+        "mod5": 45,
+        "mod5_rate": 0.225
+      },
+      "8": {
+        "total": 200,
+        "exact": 47,
+        "exact_rate": 0.235,
+        "parity": 195,
+        "parity_rate": 0.975,
+        "exact_given_parity": 0.24102564102564103,
+        "mod5": 48,
+        "mod5_rate": 0.24
+      },
+      "9": {
+        "total": 200,
+        "exact": 40,
+        "exact_rate": 0.2,
+        "parity": 187,
+        "parity_rate": 0.935,
+        "exact_given_parity": 0.21390374331550802,
+        "mod5": 42,
+        "mod5_rate": 0.21
+      },
+      "10": {
+        "total": 200,
+        "exact": 37,
+        "exact_rate": 0.185,
+        "parity": 174,
+        "parity_rate": 0.87,
+        "exact_given_parity": 0.21264367816091953,
+        "mod5": 42,
+        "mod5_rate": 0.21
+      },
+      "11": {
+        "total": 200,
+        "exact": 33,
+        "exact_rate": 0.165,
+        "parity": 163,
+        "parity_rate": 0.815,
+        "exact_given_parity": 0.20245398773006135,
+        "mod5": 40,
+        "mod5_rate": 0.2
+      },
+      "12": {
+        "total": 200,
+        "exact": 29,
+        "exact_rate": 0.145,
+        "parity": 157,
+        "parity_rate": 0.785,
+        "exact_given_parity": 0.18471337579617833,
+        "mod5": 39,
+        "mod5_rate": 0.195
+      },
+      "13": {
+        "total": 200,
+        "exact": 23,
+        "exact_rate": 0.115,
+        "parity": 135,
+        "parity_rate": 0.675,
+        "exact_given_parity": 0.17037037037037037,
+        "mod5": 34,
+        "mod5_rate": 0.17
+      },
+      "14": {
+        "total": 200,
+        "exact": 20,
+        "exact_rate": 0.1,
+        "parity": 117,
+        "parity_rate": 0.585,
+        "exact_given_parity": 0.17094017094017094,
+        "mod5": 38,
+        "mod5_rate": 0.19
+      },
+      "15": {
+        "total": 200,
+        "exact": 24,
+        "exact_rate": 0.12,
+        "parity": 127,
+        "parity_rate": 0.635,
+        "exact_given_parity": 0.1889763779527559,
+        "mod5": 36,
+        "mod5_rate": 0.18
+      },
+      "16": {
+        "total": 200,
+        "exact": 19,
+        "exact_rate": 0.095,
+        "parity": 112,
+        "parity_rate": 0.56,
+        "exact_given_parity": 0.16964285714285715,
+        "mod5": 33,
+        "mod5_rate": 0.165
+      }
+    },
+    "swap": {
+      "total": 200,
+      "swap_both": 4,
+      "swap_both_rate": 0.02,
+      "swap_both_parity": 174,
+      "swap_both_parity_rate": 0.87,
+      "swap_same_pred": 161,
+      "swap_same_pred_rate": 0.805
+    }
+  }
+}

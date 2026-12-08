@@ -1,0 +1,248 @@
+[
+  {
+    "seed": 354,
+    "omitted": false,
+    "training_keys": 380,
+    "parameters": 10602,
+    "train_key_correct": 380,
+    "designated_keys": {
+      "correct": 78,
+      "total": 78
+    },
+    "scores": {
+      "test": {
+        "correct": 2600,
+        "total": 2600
+      },
+      "swap": {
+        "correct": 400,
+        "total": 400
+      },
+      "swap_both": {
+        "correct": 200,
+        "total": 200
+      },
+      "unseen": {
+        "correct": 51,
+        "total": 200
+      },
+      "story": {
+        "correct": 32,
+        "total": 200
+      },
+      "fresh": {
+        "correct": 800,
+        "total": 800
+      },
+      "fresh64": {
+        "correct": 200,
+        "total": 200
+      }
+    }
+  },
+  {
+    "seed": 355,
+    "omitted": false,
+    "training_keys": 380,
+    "parameters": 10602,
+    "train_key_correct": 380,
+    "designated_keys": {
+      "correct": 78,
+      "total": 78
+    },
+    "scores": {
+      "test": {
+        "correct": 2600,
+        "total": 2600
+      },
+      "swap": {
+        "correct": 400,
+        "total": 400
+      },
+      "swap_both": {
+        "correct": 200,
+        "total": 200
+      },
+      "unseen": {
+        "correct": 35,
+        "total": 200
+      },
+      "story": {
+        "correct": 24,
+        "total": 200
+      },
+      "fresh": {
+        "correct": 800,
+        "total": 800
+      },
+      "fresh64": {
+        "correct": 200,
+        "total": 200
+      }
+    }
+  },
+  {
+    "seed": 356,
+    "omitted": false,
+    "training_keys": 380,
+    "parameters": 10602,
+    "train_key_correct": 380,
+    "designated_keys": {
+      "correct": 78,
+      "total": 78
+    },
+    "scores": {
+      "test": {
+        "correct": 2600,
+        "total": 2600
+      },
+      "swap": {
+        "correct": 400,
+        "total": 400
+      },
+      "swap_both": {
+        "correct": 200,
+        "total": 200
+      },
+      "unseen": {
+        "correct": 56,
+        "total": 200
+      },
+      "story": {
+        "correct": 26,
+        "total": 200
+      },
+      "fresh": {
+        "correct": 800,
+        "total": 800
+      },
+      "fresh64": {
+        "correct": 200,
+        "total": 200
+      }
+    }
+  },
+  {
+    "seed": 354,
+    "omitted": true,
+    "training_keys": 302,
+    "parameters": 10602,
+    "train_key_correct": 302,
+    "designated_keys": {
+      "correct": 0,
+      "total": 78
+    },
+    "scores": {
+      "test": {
+        "correct": 716,
+        "total": 2600
+      },
+      "swap": {
+        "correct": 117,
+        "total": 400
+      },
+      "swap_both": {
+        "correct": 26,
+        "total": 200
+      },
+      "unseen": {
+        "correct": 41,
+        "total": 200
+      },
+      "story": {
+        "correct": 29,
+        "total": 200
+      },
+      "fresh": {
+        "correct": 136,
+        "total": 800
+      },
+      "fresh64": {
+        "correct": 24,
+        "total": 200
+      }
+    }
+  },
+  {
+    "seed": 355,
+    "omitted": true,
+    "training_keys": 302,
+    "parameters": 10602,
+    "train_key_correct": 302,
+    "designated_keys": {
+      "correct": 0,
+      "total": 78
+    },
+    "scores": {
+      "test": {
+        "correct": 819,
+        "total": 2600
+      },
+      "swap": {
+        "correct": 132,
+        "total": 400
+      },
+      "swap_both": {
+        "correct": 26,
+        "total": 200
+      },
+      "unseen": {
+        "correct": 41,
+        "total": 200
+      },
+      "story": {
+        "correct": 25,
+        "total": 200
+      },
+      "fresh": {
+        "correct": 190,
+        "total": 800
+      },
+      "fresh64": {
+        "correct": 49,
+        "total": 200
+      }
+    }
+  },
+  {
+    "seed": 356,
+    "omitted": true,
+    "training_keys": 302,
+    "parameters": 10602,
+    "train_key_correct": 302,
+    "designated_keys": {
+      "correct": 0,
+      "total": 78
+    },
+    "scores": {
+      "test": {
+        "correct": 754,
+        "total": 2600
+      },
+      "swap": {
+        "correct": 117,
+        "total": 400
+      },
+      "swap_both": {
+        "correct": 23,
+        "total": 200
+      },
+      "unseen": {
+        "correct": 43,
+        "total": 200
+      },
+      "story": {
+        "correct": 24,
+        "total": 200
+      },
+      "fresh": {
+        "correct": 131,
+        "total": 800
+      },
+      "fresh64": {
+        "correct": 24,
+        "total": 200
+      }
+    }
+  }
+]

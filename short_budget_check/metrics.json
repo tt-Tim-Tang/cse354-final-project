@@ -1,0 +1,112 @@
+{
+  "model": "short_stage_fp16/B",
+  "continuation_epochs": 32,
+  "peak_lr": 2e-05,
+  "seed": 354,
+  "warmup_updates": 101,
+  "batch": 32,
+  "restarts_optimizer": true,
+  "scoring": "original FP16 full vocabulary",
+  "offset_baseline": {
+    "1": 15,
+    "2": 79
+  },
+  "history": [
+    {
+      "total_epochs": 16,
+      "additional_updates": 0,
+      "train": {
+        "1": {
+          "correct": 802,
+          "total": 802
+        },
+        "2": {
+          "correct": 736,
+          "total": 756
+        }
+      },
+      "test": {
+        "1": {
+          "correct": 1,
+          "total": 15
+        },
+        "2": {
+          "correct": 10,
+          "total": 79
+        }
+      }
+    },
+    {
+      "total_epochs": 24,
+      "additional_updates": 504,
+      "train": {
+        "1": {
+          "correct": 772,
+          "total": 802
+        },
+        "2": {
+          "correct": 655,
+          "total": 756
+        }
+      },
+      "test": {
+        "1": {
+          "correct": 1,
+          "total": 15
+        },
+        "2": {
+          "correct": 9,
+          "total": 79
+        }
+      }
+    },
+    {
+      "total_epochs": 32,
+      "additional_updates": 1008,
+      "train": {
+        "1": {
+          "correct": 802,
+          "total": 802
+        },
+        "2": {
+          "correct": 727,
+          "total": 756
+        }
+      },
+      "test": {
+        "1": {
+          "correct": 1,
+          "total": 15
+        },
+        "2": {
+          "correct": 13,
+          "total": 79
+        }
+      }
+    },
+    {
+      "total_epochs": 48,
+      "additional_updates": 2016,
+      "train": {
+        "1": {
+          "correct": 802,
+          "total": 802
+        },
+        "2": {
+          "correct": 756,
+          "total": 756
+        }
+      },
+      "test": {
+        "1": {
+          "correct": 0,
+          "total": 15
+        },
+        "2": {
+          "correct": 12,
+          "total": 79
+        }
+      }
+    }
+  ]
+}

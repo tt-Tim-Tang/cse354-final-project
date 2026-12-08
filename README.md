@@ -1,5 +1,11 @@
 # Pythia-160M 中间状态监督实验
 
+## 报告审阅
+
+当前六页英文稿：[Word 可编辑版](CSE354_project_report_expanded.docx) · [PDF 预览](CSE354_project_report_expanded.pdf)。两份人工观察草稿待各自核对：[第一份](manual_analysis/reviewer_01.md) · [第二份](manual_analysis/reviewer_02.md)。
+
+报告主表引用 [本地三种子 FP32 评测汇总](formal_run_fp16_seeds/summary_3seeds_fp32.json) 和 [逐题输出](formal_run_fp16_seeds/)。在 2,600 道主测试题上，按种子 354、355、356 排列，A 分别答对 286、293、278 道，B 分别答对 407、437、439 道。[独立 Colab 复现分支](https://github.com/tt-Tim-Tang/cse354-final-project/tree/results/seeds-355-356) 保留了另一轮训练的结果，355、356 的计数与本报告不同。扩展实验见 [状态复用与探针](state_reuse/探索结果.md) 和 [48 遍短题训练](short_budget_check/metrics.json)。
+
 ## 下载项目和权重
 
 克隆仓库即有数据、代码、全部已保存的评测结果，以及 B 的辅助分类头。17 份完整模型权重位于同一私有仓库的 [checkpoints-v1 Release](https://github.com/tt-Tim-Tang/cse354-final-project/releases/tag/checkpoints-v1)。[清单](weights_manifest.json) 列出了每个附件应该放回的路径、字节数和 SHA-256。底模及正式 A/B 合计约 1.67 GB；全部权重为 10.76 GB。

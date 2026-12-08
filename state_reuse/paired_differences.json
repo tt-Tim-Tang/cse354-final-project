@@ -1,0 +1,20 @@
+{
+  "B_aux_1 versus B_LM_16": {
+    "gained": 599,
+    "lost": 281,
+    "difference_pp": 12.23,
+    "interval_pp": [
+      10.08,
+      14.38
+    ]
+  },
+  "symmetry versus B_aux_1": {
+    "gained": 552,
+    "lost": 407,
+    "difference_pp": 5.58,
+    "interval_pp": [
+      3.31,
+      7.85
+    ]
+  }
+}
