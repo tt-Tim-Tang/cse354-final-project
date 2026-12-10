@@ -26,6 +26,14 @@ def save(fig, name):
     plt.close(fig)
 
 
+def parity_accuracy(rows):
+    correct = 0
+    for row in rows:
+        digit = row["emitted"].strip()
+        correct += digit.isdigit() and (int(digit) - row["answer"]) % 2 == 0
+    return 100 * correct / len(rows)
+
+
 def main():
     base = ROOT / "formal_run_fp16_seeds"
     seeds = [load(base / f"seed_{s}/metrics_fp32.json") for s in SEEDS]
@@ -60,9 +68,11 @@ def main():
             rows = [json.loads(x) for x in (base / f"seed_{seed}"/name/"test_predictions_fp32.jsonl").read_text().splitlines()]
             matched = {r["source_id"] for r in rows if r["split"]=="story"}
             assert len(matched)==200 and matched=={r["source_id"] for r in rows if r["split"]=="unseen"}
-            forms.append([sum(r["correct"] for r in rows if r["id"] in matched)/2,
-                          sum(r["correct"] for r in rows if r["split"]=="unseen")/2,
-                          sum(r["correct"] for r in rows if r["split"]=="story")/2])
+            forms.append([
+                parity_accuracy([r for r in rows if r["id"] in matched]),
+                parity_accuracy([r for r in rows if r["split"] == "unseen"]),
+                parity_accuracy([r for r in rows if r["split"] == "story"]),
+            ])
         for ax,vals in zip(axes,(swap,forms)):
             x=np.arange(3)+(j-.5)*.28
             for i,v in enumerate(vals):
@@ -70,7 +80,7 @@ def main():
             avg=np.mean(vals,axis=0)
             ax.hlines(avg,x-.105,x+.105,color=COLORS[name],lw=2,label=name,zorder=4)
     axes[0].set(ylabel="Pairs (%)",ylim=(-4,101))
-    axes[1].set(ylabel="Exact digit (%)",ylim=(0,27))
+    axes[1].set(ylabel="Parity accuracy (%)",ylim=(0,104),yticks=range(0,101,20))
     axes[1].legend(ncol=2,loc="upper right",handlelength=1)
     save(fig,"fig2_controls")
 
