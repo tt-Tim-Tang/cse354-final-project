@@ -1,0 +1,42 @@
+# Prompt Formats and Operation Templates
+# Source files: make_debug_data.py, make_data.py, train_debug.py
+
+## 1. Standard Arithmetic Prompt Format (train, valid, test, swap, unseen, debug32, short_stage)
+Intro:
+Start at {start}. Work modulo 10.
+
+Full prompt:
+Start at {start}. Work modulo 10. {step_1}; {step_2}; ...; {step_T}; Answer:
+
+Target token (leading space, single GPT-NeoX token):
+" {answer}"
+
+Example (debug-01, start=1, operations=[("add", 3), ("neg", 0), ("add", 2), ("sub", 1)]):
+Prompt:  Start at 1. Work modulo 10. add 3; negate the value; add 2; subtract 1; Answer:
+Aux targets (at non-final semicolons): 4, 6, 8
+Final target (at Answer:): " 7"
+
+## 2. Training / Main Evaluation Operation Templates (TEMPLATES in make_debug_data.py)
+- add(k), k in {1..9}:
+  - "add {}"
+  - "increase the value by {}"
+- sub(k), k in {1..9}:
+  - "subtract {}"
+  - "decrease the value by {}"
+- neg:
+  - "negate the value"
+  - "flip the sign"
+
+## 3. Unseen Paraphrase Templates (UNSEEN in make_data.py)
+- add(k): "raise the result by {}"
+- sub(k): "take {} away"
+- neg:    "reverse its sign"
+
+## 4. Circular Dial Story Format (STORY in make_data.py)
+Intro:
+A circular dial has marks 0 through 9 in clockwise order. The pointer starts at {start}. Where does it finish?
+
+Operations:
+- add(k): "turn clockwise {} marks"
+- sub(k): "turn counterclockwise {} marks"
+- neg:    "reflect the pointer across the line through marks 0 and 5"
