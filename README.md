@@ -43,12 +43,12 @@ Tested on Windows with an NVIDIA RTX 5060 Laptop GPU (8 GB VRAM):
 - **Prompt Templates:** All arithmetic, unseen-paraphrase, and circular dial-story prompt templates are documented in [`prompts.txt`](prompts.txt).
 - **Pretrained & Fine-Tuned Checkpoints:** Cloning the repo includes all datasets, code, archived evaluation logs/predictions, and auxiliary classifier weights (`step_head.pt`). Full model weights (17 checkpoints, 10.76 GB total; 1.67 GB for base + `formal_run_fp16` A/B) are hosted in the [`checkpoints-v1` Release](https://github.com/tt-Tim-Tang/cse354-final-project/releases/tag/checkpoints-v1) and verified against [`weights_manifest.json`](weights_manifest.json).
 
-Run the following PowerShell script from the repository root (requires GitHub CLI `gh` authenticated with repo access) to download and SHA-256 verify the weights. Uncomment the filter line to download only the base model and `formal_run_fp16` A/B checkpoints:
+Run the following PowerShell script from the repository root (requires GitHub CLI `gh` authenticated with repo access) to download and SHA-256 verify the base model and `formal_run_fp16` A/B checkpoints (1.67 GB total). To download all 17 checkpoints, replace the filtered assignment with the commented full-list assignment:
 
 ```powershell
 $manifest = Get-Content -Raw weights_manifest.json | ConvertFrom-Json
-$weights = $manifest.files
-# $weights = $weights | Where-Object { $_.path -match '^(pythia-160m|formal_run_fp16)/' }
+$weights = $manifest.files | Where-Object { $_.path -match '^(pythia-160m|formal_run_fp16)/' }
+# $weights = $manifest.files  # Optional: download all 17 checkpoints (10.76 GB).
 foreach ($w in $weights) {
     if ((Test-Path -LiteralPath $w.path) -and ((Get-FileHash -LiteralPath $w.path).Hash -eq $w.sha256)) { continue }
     $part = "$($w.path).download"
